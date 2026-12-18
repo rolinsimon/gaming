@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "target": "ES2022",
+    "allowJs": true,
+    "removeComments": false,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "preserveConstEnums": true,
+    "lib": ["dom", "es6", "es2022"],
+    "skipLibCheck": true,
+    "types": ["node"],
+    "paths": {
+      "@kumu/*": ["../kumu/src/*"],
+      "@hacksaw/*": ["../hacksaw/src/*"],
+      "@game/*": ["./src/*"],
+      "@assets/*": ["../assets/dist/*"],
+      "@3d/*": ["../3d/src/*"],
+    },
+    "strictPropertyInitialization": false,
+    "strictNullChecks": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "../kumu/src/**/*.ts", "../kumu/src/**/*.d.ts", "../hacksaw/src/**/*.ts", "../hacksaw/src/**/*.d.ts", "../3d/src/**/*.ts", "../3d/src/**/*.d.ts"],
+  "exclude": ["dist"]
+}

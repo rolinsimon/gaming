@@ -1,0 +1,120 @@
+variables:
+  ALOHA_CI_IMAGE: "registry.gitlab.com/aloha-gaming/game-clients/aloha-ci:node24-bun-docker"
+
+default:
+  image: "$ALOHA_CI_IMAGE"
+
+stages:
+  - test
+  - update-version
+
+lint:
+  stage: test
+  script:
+    - echo "Installing project dependencies"
+    - bun install
+    - echo "Linting code..."
+    - bun run lint
+  rules:
+    - if: '$CI_MERGE_REQUEST_EVENT_TYPE == "merged_result"'
+      when: never
+    - if: '$CI_COMMIT_TAG'
+      when: never
+    - when: on_success
+
+update_version:
+  stage: update-version
+  needs:
+    - job: lint
+      artifacts: false
+  script:
+    - |
+      echo "Checking last commit author"
+      LAST_AUTHOR=$(git log -1 --pretty='%an')
+      if [ "$LAST_AUTHOR" = "$ALOHA_BRUTUS_NAME" ]; then
+        echo "Last commit authored by $ALOHA_BRUTUS_NAME, exiting to avoid loop"
+        exit 0
+      fi
+    - |
+      echo "Get source branch name for current commit $CI_COMMIT_SHA"
+      RESPONSE=$(curl --silent --header "PRIVATE-TOKEN: $ALOHA_BRUTUS_TOKEN" \
+        "$CI_API_V4_URL/projects/$CI_PROJECT_ID/repository/commits/$CI_COMMIT_SHA/merge_requests")
+      SOURCE_BRANCH=$(echo "$RESPONSE" | jq -r 'if type == "array" then .[0].source_branch // empty elif type == "object" then .source_branch // empty else empty end' 2>/dev/null || true)
+      if [ -z "$SOURCE_BRANCH" ] || [ "$SOURCE_BRANCH" = "null" ]; then
+        echo "Falling back to parsing merge commit message for source branch"
+        MERGE_MSG=$(git log -1 --pretty=%B)
+        if echo "$MERGE_MSG" | grep -Eo "(feat|fix|release)/[A-Za-z0-9._-]+" >/dev/null; then
+          SOURCE_BRANCH=$(echo "$MERGE_MSG" | grep -Eo "(feat|fix|release)/[A-Za-z0-9._-]+" | head -n1)
+        fi
+      fi
+      echo "Detected source branch: ${SOURCE_BRANCH:-unknown}"
+    - |
+      echo "Setting up git credentials"
+      git config --global user.email "$ALOHA_BRUTUS_EMAIL"
+      git config --global user.name "$ALOHA_BRUTUS_NAME"
+      git config --global url."https://${ALOHA_BRUTUS_NAME}@gitlab.com/".insteadOf "https://gitlab.com/"
+    - |
+      if [ -n "${ALOHA_CI_SSH_KEY:-}" ]; then
+        echo "Setting up SSH for Git operations..."
+        mkdir -p ~/.ssh
+        echo "$ALOHA_CI_SSH_KEY" > ~/.ssh/id_rsa
+        chmod 600 ~/.ssh/id_rsa
+        ssh-keyscan -H gitlab.com >> ~/.ssh/known_hosts
+      fi
+    - |
+      echo "Setting remote with bot token"
+      git remote set-url origin https://$ALOHA_BRUTUS_NAME:$ALOHA_BRUTUS_TOKEN@$CI_SERVER_HOST/$CI_PROJECT_PATH.git
+    - |
+      echo "Fetching from origin"
+      git fetch origin --prune --tags || { echo "Failed to fetch from origin 'https://$ALOHA_BRUTUS_NAME:$ALOHA_BRUTUS_TOKEN@$CI_SERVER_HOST/$CI_PROJECT_PATH.git'"; exit 1; }
+    - |
+      echo "Determining version increment type for source branch $SOURCE_BRANCH"
+      case "$SOURCE_BRANCH" in
+        fix/*)
+          VERSION_TYPE="fix"
+          ;;
+        feat/*)
+          VERSION_TYPE="minor"
+          ;;
+        release/*)
+          VERSION_TYPE="major"
+          ;;
+        *)
+          echo "No matching branch pattern for version increment. Skipping..."
+          exit 0
+          ;;
+      esac
+    - |
+      echo "Ensuring we are on $CI_COMMIT_BRANCH branch"
+      git fetch origin $CI_COMMIT_BRANCH
+      git checkout -B $CI_COMMIT_BRANCH origin/$CI_COMMIT_BRANCH
+    - |
+      echo "Installing project dependencies"
+      bun install
+    - |
+      echo "Updating $VERSION_TYPE version"
+      aloha-increment-version $VERSION_TYPE ./package.json || { echo "Version increment failed"; exit 1; }
+    - |
+      echo "Updating lockfile"
+      bun install
+    - |
+      echo "Committing and pushing changes to $CI_COMMIT_BRANCH"
+      git add ./package.json ./bun.lock
+      if git diff --cached --quiet; then
+        echo "No version changes to commit"
+        exit 0
+      fi
+      git commit --no-verify -m "$ALOHA_BRUTUS_NAME: Increment $VERSION_TYPE version"
+      git push --no-verify origin $CI_COMMIT_BRANCH || { echo "Push failed"; exit 1; }
+    - |
+      VERSION=$(jq -r .version package.json)
+      TAG="v$VERSION"
+      echo "Tagging with $TAG"
+      git tag "$TAG"
+      git push origin "$TAG"
+    - echo "update_version complete"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+      when: on_success
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      when: on_success

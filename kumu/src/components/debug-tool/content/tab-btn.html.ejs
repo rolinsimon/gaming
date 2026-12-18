@@ -1,0 +1,18 @@
+<button
+  id='<%= tab_prefix %><%= content_id %>'
+  <%= tab_btn_data %>='<%= content_id %>'
+  class='inline-flex items-center justify-center p-4 border-b-2 border-transparent rounded-t-lg group focus:text-green-800 focus:border-b-green-800 hover:text-gray-50 hover:border-b-green-800'
+>
+  <svg
+    class='w-4 h-4 me-2 text-blue-600'
+    xmlns='http://www.w3.org/2000/svg'
+    fill='currentColor'
+    viewBox='0 0 18 18'
+  >
+    <use
+      xlink:href='<%= content_svg %>'
+      width='18px'
+      height='18px'
+    />
+  </svg><%= content_title %>
+</button>

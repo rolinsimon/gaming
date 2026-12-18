@@ -1,0 +1,29 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.vscode
+
+#environment
+.env*
+
+# testing
+/coverage
+
+# production
+/build
+.firebase
+
+# local server cache
+/resources
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,246 @@
+<div
+  id="<%= id_ui_container %>"
+  class="w-full h-full flex flex-col justify-center"
+>
+  <style>
+    .text-hacksaw-title {
+      line-height: 1.5;
+      font-size: 0.6rem;
+    }
+
+    .text-hacksaw-value {
+      line-height: 1;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+  </style>
+  <div
+    id="kumu-ui-portrait"
+    class="landscape:hidden flex w-full h-[7rem] absolute bottom-[2.4rem] justify-center items-center"
+  >
+    <div class="flex flex-row h-full items-center">
+      <div class="flex w-[2.5rem] h-[2.5rem]">
+        <button class="<%= stake_down_class %> h-full">
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_minus"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+        </button>
+      </div>
+      <div class="flex w-[6.5rem] h-full">
+        <button
+          class="<%= spin_class %> pointer-events-auto w-full aspect-square rounded-full flex items-center relative"
+        >
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95 focus:scale-95 rounded-full"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_spin"
+              width="100%"
+              height="100%"
+            />
+            <use
+              class="<%= autoplay_infinity_class %>"
+              xlink:href="assets/static/svg-kumu-menu-sheet.svg#button_infinity_black"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+          <div
+            class="<%= autoplay_remaining_class %> pointer-events-none flex h-[50%] w-full text-center items-center justify-center absolute text-base text-black"
+          >
+            50
+          </div>
+        </button>
+      </div>
+      <div class="flex w-[2.5rem] h-[2.5rem]">
+        <button class="<%= stake_up_class %> w-full h-full pointer-events-auto">
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_plus"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    id="kumu-ui-landscape"
+    class="portrait:hidden flex w-[6.5rem] h-full absolute right-[1.6rem] justify-center"
+  >
+    <div class="flex flex-col h-full items-center justify-center">
+      <div class="flex w-[2.5rem] h-[2.5rem]">
+        <button class="<%= stake_up_class %> w-full h-full pointer-events-auto">
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_plus"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+        </button>
+      </div>
+      <div class="flex w-full h-[6.5rem]">
+        <button
+          class="<%= spin_class %> pointer-events-auto w-full aspect-square rounded-full flex items-center relative"
+        >
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95 focus:scale-95 rounded-full"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_spin"
+              width="100%"
+              height="100%"
+            />
+            <use
+              class="<%= autoplay_infinity_class %>"
+              xlink:href="assets/static/svg-kumu-menu-sheet.svg#button_infinity_black"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+          <div
+            class="<%= autoplay_remaining_class %> pointer-events-none flex h-[50%] w-full text-center items-center justify-center absolute text-base text-black"
+          >
+            50
+          </div>
+        </button>
+      </div>
+      <div class="flex w-[2.5rem] h-[2.5rem]">
+        <button class="<%= stake_down_class %> h-full">
+          <svg
+            width="100%"
+            height="100%"
+            class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+          >
+            <use
+              xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_minus"
+              width="100%"
+              height="100%"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="w-full h-[8rem] absolute bottom-0 pointer-events-auto flex flex-col justify-center text-white text-xl"
+  >
+    2
+    <div
+      class="flex justify-center w-[3.5rem] h-[3.5rem] absolute bottom-[5.5rem] left-[0.75rem]"
+    >
+      <button class="<%= buy_button_class %> h-full">
+        <svg
+          width="100%"
+          height="100%"
+          class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+        >
+          <use
+            xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_ticket"
+            width="100%"
+            height="100%"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <div
+      class="flex justify-center w-[2.7rem] h-[2.7rem] absolute bottom-[2.5rem] left-[1rem]"
+    >
+      <button class="<%= menu_class %> h-full">
+        <svg
+          width="100%"
+          height="100%"
+          class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+        >
+          <use
+            xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_menu"
+            width="100%"
+            height="100%"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <div
+      class="flex justify-center w-[2.5rem] h-[2.5rem] absolute bottom-[2.6rem] right-[1.5rem]"
+    >
+      <button class="<%= autoplay_class %> h-full">
+        <svg
+          width="100%"
+          height="100%"
+          class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95"
+        >
+          <use
+            width="100%"
+            height="100%"
+            xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_autoplay"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      class="h-[2.4rem] w-full flex flex-row absolute bottom-0"
+      style="
+        background: linear-gradient(
+          180deg,
+          rgba(43, 41, 41, 0.05) 3%,
+          rgba(43, 41, 41, 0.2) 15%,
+          rgba(17, 20, 24, 0.45) 90%
+        );
+      "
+    >
+      <div class="flex w-[33.33%] h-full justify-start flex-col">
+        <span class="flex w-full text-hacksaw-title justify-center text-center">
+          <%= balance_title %>&nbsp;
+        </span>
+        <span
+          class="<%= balance_class %> flex w-full text-hacksaw-value justify-center text-center"
+        ></span>
+      </div>
+      <div class="flex w-[33.33%] h-full justify-start flex-col">
+        <span class="flex w-full text-hacksaw-title justify-center text-center">
+          <%= win_title %>&nbsp;
+        </span>
+        <span
+          class="<%= win_class %> flex w-full text-hacksaw-value justify-center text-center"
+        ></span>
+      </div>
+      <div
+        class="flex w-[33.33%] <%= fs_containerEE_class %> h-full justify-start flex-col"
+        style="display: none"
+      >
+        <span class="flex w-full text-hacksaw-title justify-center text-center">
+          <%= fs_title %> &nbsp;
+        </span>
+        <span
+          class="<%= fs_class %> flex w-full text-hacksaw-value justify-center text-center"
+          >10/11</span
+        >
+      </div>
+    </div>
+  </div>
+</div>

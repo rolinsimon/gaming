@@ -1,0 +1,15 @@
+<div class='flex flex-row items-center block-size'>
+  <img
+    id='<%= symbol_select_img_id %>'
+    src='<%= symbol_img %>'
+    alt=''
+    class='max-w-full max-h-full px-2 py-2 hover:scale-105 hover:cursor-pointer'
+  />
+  <svg class='max-w-full max-h-full hover:scale-105 hover:cursor-pointer'>
+    <use
+      id='<%= symbol_select_svg_id %>'
+      xlink:href='<%= symbol_img %>'
+      class='h-full w-full max-h-full max-w-full'
+    />
+  </svg>
+</div>

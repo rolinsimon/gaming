@@ -1,0 +1,156 @@
+<div id='<%= message_error_id %>' class='w-full h-[2rem] text-red-600 flex px-4'>
+
+</div>
+<div class='w-full h-[2rem] flex flex-row my-2 items-center'>
+  <input
+    id='<%= input_string_id %>'
+    class='w-[70%] h-[1.5rem] text-black ml-4'
+    style='min-height: auto !important;'
+  />
+  <svg
+    id='<%= erase_string_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-close'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+  <svg
+    id='<%= import_string_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-import'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+</div>
+<div
+  id='<%= erase_spins_id %>'
+  class='flex h-[2rem] w-fullborder border-solid border-white items-center justify-center bg-green-950'
+>
+  SPINS
+  <svg class='size-8 mx-2 py-2 hover:scale-105 hover:cursor-pointer'>
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-close'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+</div>
+<div
+  class='flex flex-row w-[90%] h-[2rem] ml-4 my-2 p-2 items-center border rounded-xl border-solid border-white'
+>
+  <input
+    id='<%= scenario_selection_id %>'
+    list='<%= scenario_list_id %>'
+    class='ml-2 w-[70%] h-[1.5rem] text-black'
+    style='min-height: auto !important;'
+  />
+  <datalist id='<%= scenario_list_id %>'>
+
+  </datalist>
+  <svg
+    id='<%= add_scenario_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-plus'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+  <svg
+    id='<%= spin_scenario_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-spin'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+  <svg
+    id='<%= erase_scenario_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-close'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+  <svg
+    id='<%= export_scenario_id %>'
+    class='size-6 mx-2 hover:scale-105 hover:cursor-pointer pointer-events-auto'
+  >
+    <use
+      xlink:href='assets/static/svg-debug-sheet.svg#btn-export'
+      width='100%'
+      height='100%'
+    />
+  </svg>
+</div>
+<div
+  id='<%= spins_container_id %>'
+  class='flex flex-row w-full overflow-x-scroll block-container-height'
+>
+  <button
+    id='<%= create_spin_id %>'
+    class='flex justify-center items-center min-block-size'
+  >
+    <svg class='size-14 px-2 py-2 hover:scale-105 hover:cursor-pointer'>
+      <use
+        xlink:href='assets/static/svg-debug-sheet.svg#btn-plus'
+        width='100%'
+        height='100%'
+      />
+    </svg>
+  </button>
+
+</div>
+<div
+  class='flex h-[2rem] w-full border border-solid border-white items-center justify-center bg-green-950'
+>
+  RECORDED LOCALLY
+</div>
+<div
+  id='<%= record_container_id %>'
+  class='flex flex-row w-full overflow-x-scroll block-container-height'
+>
+  <button
+    id='<%= create_record_id %>'
+    class='flex justify-center items-center min-block-size'
+  >
+    <svg class='size-14 px-2 py-2 hover:scale-105 hover:cursor-pointer'>
+      <use
+        xlink:href='assets/static/svg-debug-sheet.svg#btn-plus'
+        width='100%'
+        height='100%'
+      />
+    </svg>
+  </button>
+</div>
+<div
+  class='flex h-[2rem] w-full border border-solid border-white items-center justify-center bg-green-950'
+>
+  GAME PROPS
+</div>
+<div
+  id='<%= game_container_id %>'
+  class='flex flex-row w-full overflow-x-scroll block-container-height'
+>
+</div>
+<div
+  class='flex h-[2rem] w-full border border-solid border-white items-center justify-center bg-green-950'
+>
+  HISTORY
+</div>
+<div
+  id='<%= history_container_id %>'
+  class='flex flex-row w-full overflow-x-scroll block-container-height'
+>
+</div>

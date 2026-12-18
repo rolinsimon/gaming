@@ -1,0 +1,119 @@
+<div id='<%= content_id %>' class='w-full h-full flex flex-row gap-4 items-center' 
+<%= content_title %>="force">
+    <div class='w-[17rem] h-full flex flex-col border border-green-700 px-1 py-1'>
+        <fieldset id='<%= filter_div_id %>' class='h-[50%] flex flex-col overflow-y-auto border border-green-700 px-2 py-2'>
+
+            <legend class='text-sm'>Name Filter : </legend>
+        </fieldset>
+        <fieldset id='<%= filter_tag_div_id %>' class='h-[49%] flex flex-col overflow-y-auto border border-blue-700 px-2 py-2 mt-4'>
+
+            <legend class='text-sm'>Tag Filter : </legend>
+        </fieldset>
+        <div class='p-2 flex flex-row'>
+            <input type='checkbox' id='<%= checkbox_remember_force %>' name='rememberScenario' class='reverseHacksawFormat mr-2'>
+            <label for='rememberScenario'> Remember Scenario </label>
+        </div>
+
+
+    </div>
+    <div class='w-full h-full flex flex-col'>
+        <div class='w-full h-[90%] flex flex-col border border-green-700 px-5 py-5'>
+            <fieldset class='w-full h-[25%] flex flex-row border border-green-700 px-5 py-5'>
+                <div id='<%= scenario_manage_id %>' class='flex flex-col px-2 pt-2 gap-x-[1.5rem] max-h-[12rem] border border-green-700 content-center'>
+
+                    <input id='<%= scenario_input_id %>' class='h-[1.5rem] text-black px-2 py-2 mb-2' />
+                    <!-- <button
+                        type='button'
+                        id='<%= scenario_rename_id %>'
+                        class='flex-1 text-green-700 hover:text-white border border-green-700 hover:bg-green-800 font-medium rounded-lg text-sm px-2 py-2 text-center mb-2'
+                    >RENAME
+                    </button> -->
+                    <button
+                        type='button'
+                        id='<%= scenario_delete_id %>'
+                        class='h-[1.5rem] flex text-green-700 hover:text-white border border-green-700 hover:bg-green-800 font-medium rounded-lg text-sm px-2 py-2 text-center mb-2 items-center justify-center'
+                    >DELETE
+                    </button>
+                </div>
+                <div id='<%= scenario_data_id %>' class='overflow-x-auto flex flex-col flex-wrap px-2 pt-2 gap-x-[1.5rem] max-h-[12rem]'>
+
+                </div>
+                <legend class='text-sm'>Tags : </legend>
+            </fieldset>
+            <div id='<%= force_div_id %>' class='w-full h-[70%] overflow-auto flex flex-row flex-wrap justify-evenly px-5 py-5'>
+            </div>
+        </div>
+        <div class='w-full h-[10%] flex flex-row border border-green-700 px-5 py-5 mt-5 items-center justify-between'>
+            <span>Create Scenario from last spin : </span>
+            <input id='<%= custom_scenario_input_id %>' class='h-[1.5rem] text-black  ' />
+            <div class='w-[6rem] h-[5rem] flex flex-col '>
+                <div class='w-full h-[50%] flex flex-row  items-center justify-between'>
+                    Kumu
+                    <button id='<%= custom_kms_scenario_button_id %>' class=' h-[2rem] max-w-[2rem]'>
+                        <svg
+                        width='100%'
+                        height='100%'
+                        class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'
+                        >
+                        <use
+                            xlink:href='assets/static/svg-debug-sheet.svg#btn-record'
+                            width='100%'
+                            height='100%'
+                        />
+                        </svg>
+                    </button>
+                </div>
+                <div class='w-full h-[50%] flex flex-row items-center justify-between'>
+                    HS
+                <button id='<%= custom_scenario_button_id %>' class=' h-[2rem] max-w-[2rem]'>
+                    <svg
+                    width='100%'
+                    height='100%'
+                    class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'
+                    >
+                    <use
+                        xlink:href='assets/static/svg-debug-sheet.svg#btn-record'
+                        width='100%'
+                        height='100%'
+                    />
+                    </svg>
+                </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button data-dev-overlay class='<%= shortcut_force_ui_class %> absolute bottom-[1rem] left-0 h-[2rem] max-w-[1.5rem]'>
+        <svg
+        width='100%'
+        height='100%'
+        class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'
+        >
+        <use
+            xlink:href='assets/static/svg-debug-sheet.svg#force_tool'
+            width='100%'
+            height='100%'
+        />
+        </svg>
+    </button>
+    <button data-dev-overlay class='<%= shortcut_force_ui_class %> absolute bottom-[1rem] left-0 h-[2rem] max-w-[2rem]'>
+        <svg
+        width='100%'
+        height='100%'
+        class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'
+        >
+        <use
+            xlink:href='assets/static/svg-debug-sheet.svg#force_tool'
+            width='100%'
+            height='100%'
+        />
+        </svg>
+    </button>
+    
+    <div data-dev-overlay class='<%= force_text_ui_class %>
+        pointer-events-none flex w-[80%] text-center items-center justify-center absolute top-1 left-[-5rem] text-base text-black'
+    ></div>
+    
+    <div data-dev-overlay class='<%= force_text_ui_class %>
+        pointer-events-none flex w-[80%] text-center items-center justify-center text-base absolute top-1 left-[-5rem] text-black'
+    ></div>
+</div>

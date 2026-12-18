@@ -1,0 +1,152 @@
+<div id='<%= content_id %>' class='flex flex-col gap-4 overflow-y-auto h-full' <%=content_title %>="info">
+  <h2 class="text-2xl font-bold">Debug Info</h2>
+  <div class="flex flex-col items-center space-y-6 pb-4">
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-blue-400 mb-2">Frontend</h3>
+      <div class="text-sm space-y-2">
+
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Game Version</span>
+          <span class="font-mono">v<%= game_version %></span>
+        </div>
+
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Kumu Version</span>
+          <span class="font-mono">v<%= kumu_version %></span>
+        </div>
+
+        <%= threed_version_section %>
+      </div>
+    </div>
+
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-red-400 mb-2">Backend</h3>
+      <div class="text-sm space-y-2">
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Game ID</span>
+          <span id='<%= backend_game_id %>' class="font-mono">
+            
+          </span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Game Name</span>
+          <span id='<%= backend_game_name %>' class="font-mono">
+            
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-yellow-400 mb-2">Device Profile</h3>
+      <div class="text-sm space-y-2">
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Tier</span>
+          <span id='<%= device_tier %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Render Scale</span>
+          <span id='<%= device_render_scale %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Shadow Map</span>
+          <span id='<%= device_shadow_map %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Target FPS</span>
+          <span id='<%= device_target_fps %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Texture Atlas Scale</span>
+          <span id='<%= device_texture_scale %>' class="font-mono"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-purple-400 mb-2">Graphics Capabilities</h3>
+      <div class="text-sm space-y-2">
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">WebGL</span>
+          <span id='<%= graphics_webgl %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Max Texture Size</span>
+          <span id='<%= graphics_max_texture_size %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Max Texture Units</span>
+          <span id='<%= graphics_max_texture_units %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Highp Fragment</span>
+          <span id='<%= graphics_highp_fragment %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Highp Vertex</span>
+          <span id='<%= graphics_highp_vertex %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Anisotropy</span>
+          <span id='<%= graphics_anisotropy %>' class="font-mono"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-cyan-400 mb-2">Device Hints</h3>
+      <div class="text-sm space-y-2">
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Device Memory</span>
+          <span id='<%= hints_device_memory %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Hardware Concurrency</span>
+          <span id='<%= hints_hardware_concurrency %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Device Pixel Ratio</span>
+          <span id='<%= hints_device_pixel_ratio %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Prefers Reduced Motion</span>
+          <span id='<%= hints_reduced_motion %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Is Touch Device</span>
+          <span id='<%= hints_is_touch %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Is Mobile Likely</span>
+          <span id='<%= hints_is_mobile %>' class="font-mono"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-2/3">
+      <h3 class="text-lg font-semibold text-orange-400 mb-2">Benchmark Results</h3>
+      <div class="text-sm space-y-2">
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Score</span>
+          <span id='<%= benchmark_score %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">CPU (ms)</span>
+          <span id='<%= benchmark_cpu_ms %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">GPU (ms)</span>
+          <span id='<%= benchmark_gpu_ms %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Tier</span>
+          <span id='<%= benchmark_tier %>' class="font-mono"></span>
+        </div>
+        <div class="flex justify-between px-4">
+          <span class="text-gray-300">Reasons</span>
+          <span id='<%= benchmark_reasons %>' class="font-mono text-xs text-right max-w-[60%]"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

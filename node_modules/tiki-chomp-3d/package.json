@@ -1,0 +1,43 @@
+{
+  "name": "tiki-chomp-3d",
+  "version": "0.17.0",
+  "description": "Tiki Chomp 3D environment - Aloha Gaming",
+  "type": "module",
+  "scripts": {
+    "lint": "npx eslint ./src/",
+    "lint-fix": "npx eslint ./src/ --fix",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Luke Trimby <luke@lukas-tech.com>",
+  "license": "ISC",
+  "peerDependencies": {
+    "@babylonjs/core": "8.55.3",
+    "@babylonjs/loaders": "8.55.3",
+    "@babylonjs/materials": "8.55.3",
+    "@babylonjs/serializers": "8.55.3",
+    "aloha-kumu": "*",
+    "gsap": "^3.12.7"
+  },
+  "peerDependenciesMeta": {
+    "aloha-kumu": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@babylonjs/core": "8.55.3",
+    "@babylonjs/gui": "8.55.3",
+    "@babylonjs/gui-editor": "8.55.3",
+    "@babylonjs/inspector": "^7.54.0",
+    "@babylonjs/loaders": "8.55.3",
+    "@babylonjs/materials": "8.55.3",
+    "@babylonjs/node-editor": "8.55.3",
+    "@babylonjs/serializers": "8.55.3",
+    "@eslint/js": "^9.14.0",
+    "eslint": "^9.14.0",
+    "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.12.0",
+    "prettier": "^3.3.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.14.0"
+  }
+}

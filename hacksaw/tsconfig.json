@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": true,
+    "moduleResolution": "node",
+    "module": "ESNext",
+    "target": "ES2022",
+    "allowJs": true,
+    "removeComments": false,
+    "sourceMap": true,
+    "baseUrl": "./",
+    "resolveJsonModule": true,
+    "preserveConstEnums": true,
+    "lib": ["dom", "es6", "es2022"],
+    "paths": {
+      "@kumu/*": ["../kumu/src/*"],
+      "@hacksaw/*": ["./src/*"]
+    },
+    "strictPropertyInitialization": false,
+    "strictNullChecks": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts"],
+  "exclude": ["node_modules", "dist"]
+}

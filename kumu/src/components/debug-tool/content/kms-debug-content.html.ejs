@@ -1,0 +1,42 @@
+<div id='<%= content_id %>' class='flex h-full min-h-0 w-full flex-row gap-2 overflow-hidden'
+<%= content_title %>="kms">
+  <div class='flex h-full min-h-0 w-[18rem] shrink-0 flex-col gap-2'>
+    <fieldset class='flex h-[30%] min-h-0 w-full flex-col overflow-y-auto border border-solid border-blue-300 px-2 py-2'>
+      <legend class='text-sm'>KMS Tags:</legend>
+      <div id='<%= tag_list_id %>' class='flex flex-col gap-1'></div>
+    </fieldset>
+    <fieldset class='flex h-[70%] min-h-0 w-full flex-col overflow-y-auto border border-solid border-green-300 px-2 py-2'>
+      <legend class='text-sm'>Mocks:</legend>
+      <div id='<%= mock_list_id %>' class='flex flex-col gap-1'></div>
+    </fieldset>
+  </div>
+  <div class='flex h-full min-h-0 min-w-0 flex-1 flex-col gap-2'>
+    <fieldset class='flex shrink-0 flex-col gap-2 border border-solid border-gray-300 p-3'>
+      <legend class='text-sm'>Active Mock:</legend>
+      <div id='<%= selected_mock_label_id %>' class='text-sm text-green-300'>None selected</div>
+      <div class='flex flex-row items-center gap-4'>
+        <label class='flex items-center gap-2 text-sm'>
+          <input id='<%= sticky_selection_id %>' type='checkbox' checked class='reverseHacksawFormat'>
+          Sticky selection
+        </label>
+        <button id='<%= clear_selection_id %>' type='button' class='text-red-300 hover:text-white border border-red-700 hover:bg-red-800 font-medium rounded-lg text-sm px-2 py-1 text-center'>Clear</button>
+        <button id='<%= create_from_last_record_id %>' type='button' class='text-blue-300 hover:text-white border border-blue-700 hover:bg-blue-800 font-medium rounded-lg text-sm px-2 py-1 text-center'>Load Current Raw</button>
+        <button id='<%= copy_export_id %>' type='button' class='text-gray-300 hover:text-white border border-gray-500 hover:bg-gray-700 font-medium rounded-lg text-sm px-2 py-1 text-center'>Copy Export</button>
+      </div>
+    </fieldset>
+    <fieldset class='flex min-h-0 w-full flex-1 flex-col gap-2 border border-solid border-gray-300 p-3'>
+      <legend class='text-sm'>Build Mock:</legend>
+      <div class='grid grid-cols-3 gap-2'>
+        <input id='<%= mock_id_input_id %>' class='text-gray-950 px-2 py-1' placeholder='mock-id'>
+        <input id='<%= mock_label_input_id %>' class='text-gray-950 px-2 py-1' placeholder='Mock Label'>
+        <input id='<%= mock_tags_input_id %>' class='text-gray-950 px-2 py-1' placeholder='tag-one, tag-two'>
+      </div>
+      <textarea id='<%= mock_notes_id %>' class='h-[4rem] resize-none text-gray-950 px-2 py-1' placeholder='Notes'></textarea>
+      <textarea id='<%= mock_editor_id %>' class='min-h-0 w-full flex-1 resize-none text-gray-950 px-2 py-1' placeholder='KMS raw response JSON'></textarea>
+      <div class='flex shrink-0 items-center justify-between'>
+        <div id='<%= validation_message_id %>' class='text-sm text-gray-300'></div>
+        <button id='<%= save_local_mock_id %>' type='button' class='text-green-300 hover:text-white border border-green-700 hover:bg-green-800 font-medium rounded-lg text-sm px-3 py-1 text-center'>Save Local Mock</button>
+      </div>
+    </fieldset>
+  </div>
+</div>

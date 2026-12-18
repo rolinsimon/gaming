@@ -1,0 +1,5402 @@
+{
+  "tags": null,
+  "name": "System set",
+  "editorData": {
+    "locations": [
+      {
+        "blockId": 4293,
+        "x": 1300,
+        "y": 740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4294,
+        "x": 1300,
+        "y": 260,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4295,
+        "x": 1300,
+        "y": 540,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4296,
+        "x": 1300,
+        "y": 640,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4297,
+        "x": 40,
+        "y": 60,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4298,
+        "x": 40,
+        "y": 140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4299,
+        "x": 1300,
+        "y": 60,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4300,
+        "x": 1000,
+        "y": 840,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4301,
+        "x": 40,
+        "y": 240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4302,
+        "x": 40,
+        "y": 460,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4303,
+        "x": 40,
+        "y": 560,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4304,
+        "x": 40,
+        "y": 660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4305,
+        "x": 40,
+        "y": 740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4306,
+        "x": 1300,
+        "y": 140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4307,
+        "x": 1600,
+        "y": 60,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4308,
+        "x": 700,
+        "y": 340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4309,
+        "x": 700,
+        "y": 440,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4310,
+        "x": 1000,
+        "y": 340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4311,
+        "x": 1300,
+        "y": 340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4312,
+        "x": 1600,
+        "y": 260,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4313,
+        "x": 1600,
+        "y": 540,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4314,
+        "x": 1600,
+        "y": 740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4315,
+        "x": 1300,
+        "y": 840,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4316,
+        "x": 1300,
+        "y": 1000,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4317,
+        "x": 1300,
+        "y": 1160,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4318,
+        "x": 6040,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4319,
+        "x": 5740,
+        "y": 2240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4320,
+        "x": 1300,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4321,
+        "x": 700,
+        "y": 1880,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4322,
+        "x": 700,
+        "y": 1960,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4323,
+        "x": 1000,
+        "y": 1880,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4324,
+        "x": 700,
+        "y": 2060,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4325,
+        "x": 700,
+        "y": 2160,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4326,
+        "x": 1000,
+        "y": 2060,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4327,
+        "x": 1000,
+        "y": 2240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4328,
+        "x": 700,
+        "y": 2340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4329,
+        "x": 400,
+        "y": 2520,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4330,
+        "x": 400,
+        "y": 2840,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4331,
+        "x": 400,
+        "y": 3180,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4332,
+        "x": 400,
+        "y": 3500,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4333,
+        "x": 400,
+        "y": 3820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4334,
+        "x": 400,
+        "y": 4140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4335,
+        "x": 1000,
+        "y": 2340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4336,
+        "x": 700,
+        "y": 2520,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4337,
+        "x": 700,
+        "y": 2680,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4338,
+        "x": 700,
+        "y": 2840,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4339,
+        "x": 700,
+        "y": 3000,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4340,
+        "x": 700,
+        "y": 3180,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4341,
+        "x": 700,
+        "y": 3340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4342,
+        "x": 700,
+        "y": 3500,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4343,
+        "x": 700,
+        "y": 3660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4344,
+        "x": 700,
+        "y": 3820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4345,
+        "x": 700,
+        "y": 3980,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4346,
+        "x": 700,
+        "y": 4140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4347,
+        "x": 700,
+        "y": 4300,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4348,
+        "x": 1640,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4349,
+        "x": 1980,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4350,
+        "x": 2320,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4351,
+        "x": 2620,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4352,
+        "x": 2920,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4353,
+        "x": 3220,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4354,
+        "x": 3520,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4355,
+        "x": 3820,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4356,
+        "x": 5060,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4357,
+        "x": 4160,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4358,
+        "x": 4160,
+        "y": 1880,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4359,
+        "x": 4160,
+        "y": 2060,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4360,
+        "x": 4760,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4361,
+        "x": 4460,
+        "y": 1720,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4362,
+        "x": 4460,
+        "y": 1880,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4363,
+        "x": 4460,
+        "y": 2060,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4364,
+        "x": 5400,
+        "y": 1580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4365,
+        "x": 6040,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4366,
+        "x": 5740,
+        "y": 5320,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4367,
+        "x": 1300,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4368,
+        "x": 700,
+        "y": 4960,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4369,
+        "x": 700,
+        "y": 5060,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4370,
+        "x": 1000,
+        "y": 4960,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4371,
+        "x": 700,
+        "y": 5140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4372,
+        "x": 700,
+        "y": 5240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4373,
+        "x": 1000,
+        "y": 5140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4374,
+        "x": 1000,
+        "y": 5340,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4375,
+        "x": 700,
+        "y": 5420,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4376,
+        "x": 400,
+        "y": 5600,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4377,
+        "x": 400,
+        "y": 5940,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4378,
+        "x": 400,
+        "y": 6260,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4379,
+        "x": 400,
+        "y": 6580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4380,
+        "x": 1000,
+        "y": 5420,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4381,
+        "x": 700,
+        "y": 5600,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4382,
+        "x": 700,
+        "y": 5760,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4383,
+        "x": 700,
+        "y": 5940,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4384,
+        "x": 700,
+        "y": 6100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4385,
+        "x": 700,
+        "y": 6260,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4386,
+        "x": 700,
+        "y": 6420,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4387,
+        "x": 700,
+        "y": 6580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4388,
+        "x": 700,
+        "y": 6740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4389,
+        "x": 1640,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4390,
+        "x": 1980,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4391,
+        "x": 2320,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4392,
+        "x": 2620,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4393,
+        "x": 2920,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4394,
+        "x": 3220,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4395,
+        "x": 3520,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4396,
+        "x": 3820,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4397,
+        "x": 5060,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4398,
+        "x": 4160,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4399,
+        "x": 4160,
+        "y": 4980,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4400,
+        "x": 4160,
+        "y": 5140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4401,
+        "x": 4760,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4402,
+        "x": 4460,
+        "y": 4820,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4403,
+        "x": 4460,
+        "y": 4980,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4404,
+        "x": 4460,
+        "y": 5140,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4405,
+        "x": 5400,
+        "y": 4660,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4406,
+        "x": 5140,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4407,
+        "x": 4840,
+        "y": 7760,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4408,
+        "x": 1000,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4409,
+        "x": 400,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4410,
+        "x": 400,
+        "y": 7480,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4411,
+        "x": 700,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4412,
+        "x": 400,
+        "y": 7580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4413,
+        "x": 400,
+        "y": 7680,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4414,
+        "x": 700,
+        "y": 7580,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4415,
+        "x": 700,
+        "y": 7760,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4416,
+        "x": 1340,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4417,
+        "x": 1680,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4418,
+        "x": 2020,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4419,
+        "x": 2020,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4420,
+        "x": 2020,
+        "y": 7560,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4421,
+        "x": 2020,
+        "y": 7740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4422,
+        "x": 2620,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4423,
+        "x": 2320,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4424,
+        "x": 2320,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4425,
+        "x": 2320,
+        "y": 7560,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4426,
+        "x": 2320,
+        "y": 7740,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4427,
+        "x": 2920,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4428,
+        "x": 4160,
+        "y": 7100,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4429,
+        "x": 3260,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4430,
+        "x": 3260,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4431,
+        "x": 3260,
+        "y": 7560,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4432,
+        "x": 3860,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4433,
+        "x": 3560,
+        "y": 7240,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4434,
+        "x": 3560,
+        "y": 7400,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4435,
+        "x": 3560,
+        "y": 7560,
+        "isCollapsed": false
+      },
+      {
+        "blockId": 4436,
+        "x": 4500,
+        "y": 7100,
+        "isCollapsed": false
+      }
+    ],
+    "frames": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1940,
+        "height": 1400,
+        "color": [
+          0.25,
+          0.25,
+          0.32
+        ],
+        "name": "SHARED  |  flare texture",
+        "isCollapsed": false,
+        "blocks": [
+          4313,
+          4293,
+          4294,
+          4295,
+          4296,
+          4297,
+          4299,
+          4300,
+          4303,
+          4304,
+          4306,
+          4307,
+          4308,
+          4309,
+          4310,
+          4311,
+          4312,
+          4315,
+          4316,
+          4317,
+          4314,
+          4301,
+          4298,
+          4302,
+          4305
+        ],
+        "comments": ""
+      },
+      {
+        "x": 360,
+        "y": 1520,
+        "width": 6020,
+        "height": 3000,
+        "color": [
+          0.62,
+          0.32,
+          0.15
+        ],
+        "name": "OUTER FLAME  |  720 particles/s, orange palette",
+        "isCollapsed": false,
+        "blocks": [
+          4364,
+          4356,
+          4319,
+          4318,
+          4323,
+          4321,
+          4322,
+          4326,
+          4324,
+          4325,
+          4327,
+          4335,
+          4328,
+          4336,
+          4337,
+          4338,
+          4339,
+          4340,
+          4341,
+          4342,
+          4343,
+          4344,
+          4345,
+          4346,
+          4347,
+          4320,
+          4330,
+          4332,
+          4334,
+          4348,
+          4349,
+          4350,
+          4351,
+          4352,
+          4353,
+          4354,
+          4355,
+          4360,
+          4357,
+          4358,
+          4359,
+          4361,
+          4362,
+          4363,
+          4329,
+          4331,
+          4333
+        ],
+        "comments": ""
+      },
+      {
+        "x": 360,
+        "y": 4600,
+        "width": 6020,
+        "height": 2340,
+        "color": [
+          0.62,
+          0.52,
+          0.18
+        ],
+        "name": "INNER FLAME  |  320 particles/s, yellow palette",
+        "isCollapsed": false,
+        "blocks": [
+          4405,
+          4397,
+          4366,
+          4365,
+          4370,
+          4368,
+          4369,
+          4373,
+          4371,
+          4372,
+          4374,
+          4380,
+          4375,
+          4381,
+          4382,
+          4383,
+          4384,
+          4385,
+          4386,
+          4387,
+          4388,
+          4367,
+          4377,
+          4379,
+          4389,
+          4390,
+          4391,
+          4392,
+          4393,
+          4394,
+          4395,
+          4396,
+          4401,
+          4398,
+          4399,
+          4400,
+          4402,
+          4403,
+          4404,
+          4376,
+          4378
+        ],
+        "comments": ""
+      },
+      {
+        "x": 360,
+        "y": 7040,
+        "width": 5120,
+        "height": 900,
+        "color": [
+          0.55,
+          0.48,
+          0.3
+        ],
+        "name": "CORE GLOW  |  96 particles/s, soft yellow glow",
+        "isCollapsed": false,
+        "blocks": [
+          4436,
+          4428,
+          4407,
+          4406,
+          4411,
+          4410,
+          4414,
+          4413,
+          4415,
+          4408,
+          4416,
+          4417,
+          4418,
+          4419,
+          4420,
+          4421,
+          4423,
+          4424,
+          4425,
+          4426,
+          4422,
+          4427,
+          4432,
+          4429,
+          4430,
+          4431,
+          4433,
+          4434,
+          4435,
+          4409,
+          4412
+        ],
+        "comments": ""
+      }
+    ],
+    "x": 476.23994724613897,
+    "y": 77.07203444034425,
+    "zoom": 0.12100000000000002
+  },
+  "customType": "BABYLON.NodeParticleSystemSet",
+  "blocks": [
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4293,
+      "name": "Age (0-1)",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 8,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4294,
+      "name": "Direction",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 8,
+      "contextualValue": 2,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4295,
+      "name": "Position",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 8,
+      "contextualValue": 1,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4296,
+      "name": "Scaled direction",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 8,
+      "contextualValue": 6,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4297,
+      "name": "Initial color",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 19,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4298,
+      "name": "Target color",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 20,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4299,
+      "name": "Zero",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4300,
+      "name": "One",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 1
+    },
+    {
+      "customType": "BABYLON.ParticleTextureSourceBlock",
+      "id": 4301,
+      "name": "Flare texture",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "texture"
+        }
+      ],
+      "url": "",
+      "serializedCachedData": true,
+      "invertY": true
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4302,
+      "name": "Launch direction min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 8,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Vector3",
+      "value": [
+        -0.187,
+        1,
+        -0.187
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4303,
+      "name": "Launch direction max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 8,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Vector3",
+      "value": [
+        0.187,
+        1,
+        0.187
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4304,
+      "name": "Ring radius",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 28.5
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4305,
+      "name": "Ring height",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 5
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4306,
+      "name": "Two pi",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 6.2832
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4307,
+      "name": "Random spin 0-2pi",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4306,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4308,
+      "name": "Drag per second (2.03125)",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 2.03125
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4309,
+      "name": "Delta",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 2,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4310,
+      "name": "Drag * delta",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4308,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4309,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.ParticleTrigonometryBlock",
+      "id": 4311,
+      "name": "1 - drag*delta",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "input",
+          "inputName": "input",
+          "targetBlockId": 4310,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 16
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4312,
+      "name": "Direction * (1 - drag*delta)",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4294,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4311,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4313,
+      "name": "Position + scaled direction",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4295,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4296,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4314,
+      "name": "Fade over life",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4315,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4316,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4317,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 4
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4315,
+      "name": "Fade over life @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4316,
+      "name": "Fade over life @0.55",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.55
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4317,
+      "name": "Fade over life @1",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 1
+    },
+    {
+      "customType": "BABYLON.SystemBlock",
+      "id": 4318,
+      "name": "Outer flame",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4364,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "emitRate",
+          "valueType": "number",
+          "value": 10,
+          "inputName": "emitRate",
+          "targetBlockId": 4319,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "texture",
+          "inputName": "texture",
+          "targetBlockId": 4301,
+          "targetConnectionName": "texture",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "translationPivot"
+        },
+        {
+          "name": "textureMask"
+        },
+        {
+          "name": "targetStopDuration",
+          "valueType": "number",
+          "value": 0
+        },
+        {
+          "name": "onStart"
+        },
+        {
+          "name": "onEnd"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "system"
+        }
+      ],
+      "capacity": 470,
+      "manualEmitCount": -1,
+      "blendMode": 1,
+      "updateSpeed": 0.0167,
+      "preWarmCycles": 0,
+      "preWarmStepOffset": 1,
+      "isBillboardBased": true,
+      "billBoardMode": 8,
+      "isLocal": false,
+      "disposeOnStop": false,
+      "doNoStart": false,
+      "renderingGroupId": 0,
+      "startDelay": 0,
+      "customShader": null
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4319,
+      "name": "Outer flame emit rate",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 1,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 720
+    },
+    {
+      "customType": "BABYLON.CreateParticleBlock",
+      "id": 4320,
+      "name": "Outer flame create",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "emitPower",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "emitPower",
+          "targetBlockId": 4323,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "lifeTime",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "lifeTime",
+          "targetBlockId": 4326,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "inputName": "color",
+          "targetBlockId": 4327,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "colorDead",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "inputName": "colorDead",
+          "targetBlockId": 4335,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "scale",
+          "valueType": "BABYLON.Vector2",
+          "value": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "angle",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "angle",
+          "targetBlockId": 4307,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "size",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "particle"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4321,
+      "name": "Outer flame speed min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 531.25
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4322,
+      "name": "Outer flame speed max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 625
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4323,
+      "name": "Outer flame speed",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4321,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4322,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4324,
+      "name": "Outer flame lifetime min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.38763
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4325,
+      "name": "Outer flame lifetime max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.51684
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4326,
+      "name": "Outer flame lifetime",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4324,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4325,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4327,
+      "name": "Outer flame start color",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.55,
+        0.06,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4328,
+      "name": "Outer flame palette pick",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4329,
+      "name": "Outer flame palette color 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.6,
+        0.08,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4330,
+      "name": "Outer flame palette color 2",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.48,
+        0.05,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4331,
+      "name": "Outer flame palette color 3",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.38,
+        0.04,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4332,
+      "name": "Outer flame palette color 4",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        0.97,
+        0.29,
+        0.03,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4333,
+      "name": "Outer flame palette color 5",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        0.92,
+        0.21,
+        0.025,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4334,
+      "name": "Outer flame palette color 6",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        0.84,
+        0.14,
+        0.02,
+        0.55
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4335,
+      "name": "Outer flame palette",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4328,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4336,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4337,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4338,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3",
+          "inputName": "value3",
+          "targetBlockId": 4339,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value4",
+          "inputName": "value4",
+          "targetBlockId": 4340,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value5",
+          "inputName": "value5",
+          "targetBlockId": 4341,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value6",
+          "inputName": "value6",
+          "targetBlockId": 4342,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value7",
+          "inputName": "value7",
+          "targetBlockId": 4343,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value8",
+          "inputName": "value8",
+          "targetBlockId": 4344,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value9",
+          "inputName": "value9",
+          "targetBlockId": 4345,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value10",
+          "inputName": "value10",
+          "targetBlockId": 4346,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value11",
+          "inputName": "value11",
+          "targetBlockId": 4347,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value12"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 13
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4336,
+      "name": "Outer flame palette @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4329,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4337,
+      "name": "Outer flame palette @0.166",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4329,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.166
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4338,
+      "name": "Outer flame palette @0.167",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4330,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.167
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4339,
+      "name": "Outer flame palette @0.332",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4330,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.332
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4340,
+      "name": "Outer flame palette @0.333",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4331,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.333
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4341,
+      "name": "Outer flame palette @0.499",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4331,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.499
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4342,
+      "name": "Outer flame palette @0.5",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4332,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.5
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4343,
+      "name": "Outer flame palette @0.666",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4332,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.666
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4344,
+      "name": "Outer flame palette @0.667",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4333,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.667
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4345,
+      "name": "Outer flame palette @0.832",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4333,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.832
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4346,
+      "name": "Outer flame palette @0.833",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4334,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.833
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4347,
+      "name": "Outer flame palette @0.999",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4334,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.999
+    },
+    {
+      "customType": "BABYLON.CylinderShapeBlock",
+      "id": 4348,
+      "name": "Outer flame ring",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4320,
+          "targetConnectionName": "particle",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radius",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radius",
+          "targetBlockId": 4304,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "height",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "height",
+          "targetBlockId": 4305,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radiusRange",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radiusRange",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "directionRandomizer",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "directionRandomizer",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction1",
+          "inputName": "direction1",
+          "targetBlockId": 4302,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction2",
+          "inputName": "direction2",
+          "targetBlockId": 4303,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateDirectionBlock",
+      "id": 4349,
+      "name": "Outer flame update direction",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4348,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction",
+          "inputName": "direction",
+          "targetBlockId": 4312,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4350,
+      "name": "Outer flame color change speed",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 2.2
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4351,
+      "name": "Outer flame age*speed",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4350,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4352,
+      "name": "Outer flame color blend",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4351,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 5
+    },
+    {
+      "customType": "BABYLON.ParticleLerpBlock",
+      "id": 4353,
+      "name": "Outer flame color lerp",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4297,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4298,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "gradient",
+          "targetBlockId": 4352,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4354,
+      "name": "Outer flame faded color",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4353,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4314,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.UpdateColorBlock",
+      "id": 4355,
+      "name": "Outer flame update color",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4349,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "inputName": "color",
+          "targetBlockId": 4354,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateSizeBlock",
+      "id": 4356,
+      "name": "Outer flame update size",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4355,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "inputName": "size",
+          "targetBlockId": 4360,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4357,
+      "name": "Outer flame size 0",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 36.38
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4358,
+      "name": "Outer flame size 0.55",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 36.38
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4359,
+      "name": "Outer flame size 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 18.19
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4360,
+      "name": "Outer flame size over life",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4361,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4362,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4363,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 4
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4361,
+      "name": "Outer flame size over life @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4357,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4362,
+      "name": "Outer flame size over life @0.55",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4358,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.55
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4363,
+      "name": "Outer flame size over life @1",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4359,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 1
+    },
+    {
+      "customType": "BABYLON.UpdatePositionBlock",
+      "id": 4364,
+      "name": "Outer flame update position",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4356,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "position",
+          "inputName": "position",
+          "targetBlockId": 4313,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.SystemBlock",
+      "id": 4365,
+      "name": "Inner flame",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4405,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "emitRate",
+          "valueType": "number",
+          "value": 10,
+          "inputName": "emitRate",
+          "targetBlockId": 4366,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "texture",
+          "inputName": "texture",
+          "targetBlockId": 4301,
+          "targetConnectionName": "texture",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "translationPivot"
+        },
+        {
+          "name": "textureMask"
+        },
+        {
+          "name": "targetStopDuration",
+          "valueType": "number",
+          "value": 0
+        },
+        {
+          "name": "onStart"
+        },
+        {
+          "name": "onEnd"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "system"
+        }
+      ],
+      "capacity": 200,
+      "manualEmitCount": -1,
+      "blendMode": 1,
+      "updateSpeed": 0.0167,
+      "preWarmCycles": 0,
+      "preWarmStepOffset": 1,
+      "isBillboardBased": true,
+      "billBoardMode": 8,
+      "isLocal": false,
+      "disposeOnStop": false,
+      "doNoStart": false,
+      "renderingGroupId": 0,
+      "startDelay": 0,
+      "customShader": null
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4366,
+      "name": "Inner flame emit rate",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 1,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 320
+    },
+    {
+      "customType": "BABYLON.CreateParticleBlock",
+      "id": 4367,
+      "name": "Inner flame create",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "emitPower",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "emitPower",
+          "targetBlockId": 4370,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "lifeTime",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "lifeTime",
+          "targetBlockId": 4373,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "inputName": "color",
+          "targetBlockId": 4374,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "colorDead",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "inputName": "colorDead",
+          "targetBlockId": 4380,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "scale",
+          "valueType": "BABYLON.Vector2",
+          "value": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "angle",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "angle",
+          "targetBlockId": 4307,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "size",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "particle"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4368,
+      "name": "Inner flame speed min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 531.25
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4369,
+      "name": "Inner flame speed max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 625
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4370,
+      "name": "Inner flame speed",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4368,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4369,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4371,
+      "name": "Inner flame lifetime min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.28426
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4372,
+      "name": "Inner flame lifetime max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.41347
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4373,
+      "name": "Inner flame lifetime",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4371,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4372,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4374,
+      "name": "Inner flame start color",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.93,
+        0.42,
+        0.5
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4375,
+      "name": "Inner flame palette pick",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4376,
+      "name": "Inner flame palette color 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.88,
+        0.28,
+        0.5
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4377,
+      "name": "Inner flame palette color 2",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.8,
+        0.18,
+        0.5
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4378,
+      "name": "Inner flame palette color 3",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.71,
+        0.12,
+        0.5
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4379,
+      "name": "Inner flame palette color 4",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.62,
+        0.08,
+        0.5
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4380,
+      "name": "Inner flame palette",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4375,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4381,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4382,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4383,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3",
+          "inputName": "value3",
+          "targetBlockId": 4384,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value4",
+          "inputName": "value4",
+          "targetBlockId": 4385,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value5",
+          "inputName": "value5",
+          "targetBlockId": 4386,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value6",
+          "inputName": "value6",
+          "targetBlockId": 4387,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value7",
+          "inputName": "value7",
+          "targetBlockId": 4388,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value8"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 9
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4381,
+      "name": "Inner flame palette @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4376,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4382,
+      "name": "Inner flame palette @0.249",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4376,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.249
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4383,
+      "name": "Inner flame palette @0.25",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4377,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.25
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4384,
+      "name": "Inner flame palette @0.499",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4377,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.499
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4385,
+      "name": "Inner flame palette @0.5",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4378,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.5
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4386,
+      "name": "Inner flame palette @0.749",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4378,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.749
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4387,
+      "name": "Inner flame palette @0.75",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4379,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.75
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4388,
+      "name": "Inner flame palette @0.999",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4379,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.999
+    },
+    {
+      "customType": "BABYLON.CylinderShapeBlock",
+      "id": 4389,
+      "name": "Inner flame ring",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4367,
+          "targetConnectionName": "particle",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radius",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radius",
+          "targetBlockId": 4304,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "height",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "height",
+          "targetBlockId": 4305,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radiusRange",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radiusRange",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "directionRandomizer",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "directionRandomizer",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction1",
+          "inputName": "direction1",
+          "targetBlockId": 4302,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction2",
+          "inputName": "direction2",
+          "targetBlockId": 4303,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateDirectionBlock",
+      "id": 4390,
+      "name": "Inner flame update direction",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4389,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction",
+          "inputName": "direction",
+          "targetBlockId": 4312,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4391,
+      "name": "Inner flame color change speed",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 1.6
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4392,
+      "name": "Inner flame age*speed",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4391,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4393,
+      "name": "Inner flame color blend",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4392,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 5
+    },
+    {
+      "customType": "BABYLON.ParticleLerpBlock",
+      "id": 4394,
+      "name": "Inner flame color lerp",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4297,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4298,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "gradient",
+          "targetBlockId": 4393,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleMathBlock",
+      "id": 4395,
+      "name": "Inner flame faded color",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "left",
+          "inputName": "left",
+          "targetBlockId": 4394,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "right",
+          "inputName": "right",
+          "targetBlockId": 4314,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "operation": 2
+    },
+    {
+      "customType": "BABYLON.UpdateColorBlock",
+      "id": 4396,
+      "name": "Inner flame update color",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4390,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "inputName": "color",
+          "targetBlockId": 4395,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateSizeBlock",
+      "id": 4397,
+      "name": "Inner flame update size",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4396,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "inputName": "size",
+          "targetBlockId": 4401,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4398,
+      "name": "Inner flame size 0",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 20.33
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4399,
+      "name": "Inner flame size 0.55",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 20.33
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4400,
+      "name": "Inner flame size 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 10.165
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4401,
+      "name": "Inner flame size over life",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4402,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4403,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4404,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 4
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4402,
+      "name": "Inner flame size over life @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4398,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4403,
+      "name": "Inner flame size over life @0.55",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4399,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.55
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4404,
+      "name": "Inner flame size over life @1",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4400,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 1
+    },
+    {
+      "customType": "BABYLON.UpdatePositionBlock",
+      "id": 4405,
+      "name": "Inner flame update position",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4397,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "position",
+          "inputName": "position",
+          "targetBlockId": 4313,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.SystemBlock",
+      "id": 4406,
+      "name": "Core glow",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4436,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "emitRate",
+          "valueType": "number",
+          "value": 10,
+          "inputName": "emitRate",
+          "targetBlockId": 4407,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "texture",
+          "inputName": "texture",
+          "targetBlockId": 4301,
+          "targetConnectionName": "texture",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "translationPivot"
+        },
+        {
+          "name": "textureMask"
+        },
+        {
+          "name": "targetStopDuration",
+          "valueType": "number",
+          "value": 0
+        },
+        {
+          "name": "onStart"
+        },
+        {
+          "name": "onEnd"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "system"
+        }
+      ],
+      "capacity": 90,
+      "manualEmitCount": -1,
+      "blendMode": 1,
+      "updateSpeed": 0.0167,
+      "preWarmCycles": 0,
+      "preWarmStepOffset": 1,
+      "isBillboardBased": true,
+      "billBoardMode": 7,
+      "isLocal": false,
+      "disposeOnStop": false,
+      "doNoStart": false,
+      "renderingGroupId": 0,
+      "startDelay": 0,
+      "customShader": null
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4407,
+      "name": "Core glow emit rate",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 1,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 96
+    },
+    {
+      "customType": "BABYLON.CreateParticleBlock",
+      "id": 4408,
+      "name": "Core glow create",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "emitPower",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "emitPower",
+          "targetBlockId": 4411,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "lifeTime",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "lifeTime",
+          "targetBlockId": 4414,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "inputName": "color",
+          "targetBlockId": 4415,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "colorDead",
+          "valueType": "BABYLON.Color4",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "scale",
+          "valueType": "BABYLON.Vector2",
+          "value": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "angle",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "angle",
+          "targetBlockId": 4307,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "size",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "particle"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4409,
+      "name": "Core glow speed min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 562.5
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4410,
+      "name": "Core glow speed max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 625
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4411,
+      "name": "Core glow speed",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4409,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4410,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4412,
+      "name": "Core glow lifetime min",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.3101
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4413,
+      "name": "Core glow lifetime max",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 0.46515
+    },
+    {
+      "customType": "BABYLON.ParticleRandomBlock",
+      "id": 4414,
+      "name": "Core glow lifetime",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "min",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "min",
+          "targetBlockId": 4412,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "max",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "max",
+          "targetBlockId": 4413,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "lockMode": 1
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4415,
+      "name": "Core glow start color",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.9,
+        0.35,
+        0
+      ]
+    },
+    {
+      "customType": "BABYLON.CylinderShapeBlock",
+      "id": 4416,
+      "name": "Core glow ring",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4408,
+          "targetConnectionName": "particle",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radius",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radius",
+          "targetBlockId": 4304,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "height",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "height",
+          "targetBlockId": 4305,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "radiusRange",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "radiusRange",
+          "targetBlockId": 4300,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "directionRandomizer",
+          "valueType": "number",
+          "value": 0,
+          "inputName": "directionRandomizer",
+          "targetBlockId": 4299,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction1",
+          "inputName": "direction1",
+          "targetBlockId": 4302,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction2",
+          "inputName": "direction2",
+          "targetBlockId": 4303,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateDirectionBlock",
+      "id": 4417,
+      "name": "Core glow update direction",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4416,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "direction",
+          "inputName": "direction",
+          "targetBlockId": 4312,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4418,
+      "name": "Core glow color 0",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.9,
+        0.35,
+        0
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4419,
+      "name": "Core glow color 0.15",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.9,
+        0.35,
+        0.07
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4420,
+      "name": "Core glow color 0.7",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.9,
+        0.35,
+        0.07
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4421,
+      "name": "Core glow color 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 128,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "BABYLON.Color4",
+      "value": [
+        1,
+        0.9,
+        0.35,
+        0
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4422,
+      "name": "Core glow color over life",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4423,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4424,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4425,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3",
+          "inputName": "value3",
+          "targetBlockId": 4426,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value4"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 5
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4423,
+      "name": "Core glow color over life @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4418,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4424,
+      "name": "Core glow color over life @0.15",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4419,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.15
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4425,
+      "name": "Core glow color over life @0.7",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4420,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.7
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4426,
+      "name": "Core glow color over life @1",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4421,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 1
+    },
+    {
+      "customType": "BABYLON.UpdateColorBlock",
+      "id": 4427,
+      "name": "Core glow update color",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4417,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "color",
+          "inputName": "color",
+          "targetBlockId": 4422,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.UpdateSizeBlock",
+      "id": 4428,
+      "name": "Core glow update size",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4427,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "size",
+          "inputName": "size",
+          "targetBlockId": 4432,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4429,
+      "name": "Core glow size 0",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 45.475
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4430,
+      "name": "Core glow size 0.55",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 45.475
+    },
+    {
+      "customType": "BABYLON.ParticleInputBlock",
+      "id": 4431,
+      "name": "Core glow size 1",
+      "visibleOnFrame": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "type": 2,
+      "contextualValue": 0,
+      "systemSource": 0,
+      "min": 0,
+      "max": 0,
+      "groupInInspector": "",
+      "displayInInspector": false,
+      "valueType": "number",
+      "value": 22.738
+    },
+    {
+      "customType": "BABYLON.ParticleGradientBlock",
+      "id": 4432,
+      "name": "Core glow size over life",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "gradient",
+          "valueType": "number",
+          "value": 1,
+          "inputName": "gradient",
+          "targetBlockId": 4293,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value0",
+          "inputName": "value0",
+          "targetBlockId": 4433,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value1",
+          "inputName": "value1",
+          "targetBlockId": 4434,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value2",
+          "inputName": "value2",
+          "targetBlockId": 4435,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "value3"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "_entryCount": 4
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4433,
+      "name": "Core glow size over life @0",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4429,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4434,
+      "name": "Core glow size over life @0.55",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4430,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 0.55
+    },
+    {
+      "customType": "BABYLON.ParticleGradientValueBlock",
+      "id": 4435,
+      "name": "Core glow size over life @1",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "value",
+          "inputName": "value",
+          "targetBlockId": 4431,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ],
+      "reference": 1
+    },
+    {
+      "customType": "BABYLON.UpdatePositionBlock",
+      "id": 4436,
+      "name": "Core glow update position",
+      "visibleOnFrame": false,
+      "inputs": [
+        {
+          "name": "particle",
+          "inputName": "particle",
+          "targetBlockId": 4428,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        },
+        {
+          "name": "position",
+          "inputName": "position",
+          "targetBlockId": 4313,
+          "targetConnectionName": "output",
+          "isExposedOnFrame": true,
+          "exposedPortPosition": -1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output"
+        }
+      ]
+    }
+  ]
+}

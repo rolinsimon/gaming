@@ -1,0 +1,1532 @@
+tiki_bigwin.png
+size: 2048, 2645
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+aloha_flower_01
+  rotate: false
+  xy: 476, 1932
+  size: 109, 112
+  orig: 109, 112
+  offset: 0, 0
+  index: -1
+aloha_flower_02
+  rotate: false
+  xy: 927, 1932
+  size: 104, 96
+  orig: 104, 96
+  offset: 0, 0
+  index: -1
+aloha_flower_03
+  rotate: false
+  xy: 813, 1932
+  size: 110, 95
+  orig: 110, 95
+  offset: 0, 0
+  index: -1
+aloha_flower_04
+  rotate: false
+  xy: 1948, 392
+  size: 95, 114
+  orig: 95, 114
+  offset: 0, 0
+  index: -1
+aloha_flower_05
+  rotate: false
+  xy: 1948, 510
+  size: 94, 104
+  orig: 94, 104
+  offset: 0, 0
+  index: -1
+aloha_flower_06
+  rotate: false
+  xy: 482, 2142
+  size: 110, 85
+  orig: 110, 85
+  offset: 0, 0
+  index: -1
+aloha_flower_07
+  rotate: false
+  xy: 913, 2032
+  size: 95, 88
+  orig: 95, 88
+  offset: 0, 0
+  index: -1
+aloha_flower_08
+  rotate: false
+  xy: 903, 2218
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+aloha_flower_09
+  rotate: false
+  xy: 1155, 2274
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+aloha_flower_10
+  rotate: false
+  xy: 1060, 2348
+  size: 61, 70
+  orig: 61, 70
+  offset: 0, 0
+  index: -1
+aloha_flower_11
+  rotate: false
+  xy: 1225, 2404
+  size: 66, 67
+  orig: 66, 67
+  offset: 0, 0
+  index: -1
+aloha_gem_01
+  rotate: false
+  xy: 1881, 2069
+  size: 127, 126
+  orig: 127, 126
+  offset: 0, 0
+  index: -1
+aloha_gem_02
+  rotate: false
+  xy: 1920, 262
+  size: 121, 126
+  orig: 121, 126
+  offset: 0, 0
+  index: -1
+aloha_gem_03
+  rotate: false
+  xy: 813, 2031
+  size: 96, 100
+  orig: 96, 100
+  offset: 0, 0
+  index: -1
+aloha_gem_04
+  rotate: false
+  xy: 1961, 983
+  size: 83, 94
+  orig: 83, 94
+  offset: 0, 0
+  index: -1
+aloha_gem_05
+  rotate: false
+  xy: 1531, 2156
+  size: 88, 81
+  orig: 88, 81
+  offset: 0, 0
+  index: -1
+aloha_gem_06
+  rotate: false
+  xy: 538, 2238
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1
+aloha_gem_07
+  rotate: false
+  xy: 1307, 2315
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+aloha_gem_08
+  rotate: false
+  xy: 208, 2384
+  size: 76, 75
+  orig: 76, 75
+  offset: 0, 0
+  index: -1
+aloha_gem_09
+  rotate: false
+  xy: 1227, 2334
+  size: 70, 66
+  orig: 70, 66
+  offset: 0, 0
+  index: -1
+aloha_gem_10
+  rotate: false
+  xy: 1583, 2243
+  size: 76, 68
+  orig: 76, 68
+  offset: 0, 0
+  index: -1
+aloha_gem_11
+  rotate: false
+  xy: 288, 2406
+  size: 59, 66
+  orig: 59, 66
+  offset: 0, 0
+  index: -1
+aloha_gem_12
+  rotate: false
+  xy: 512, 2447
+  size: 51, 49
+  orig: 51, 49
+  offset: 0, 0
+  index: -1
+aloha_gem_13
+  rotate: false
+  xy: 802, 2430
+  size: 52, 55
+  orig: 52, 55
+  offset: 0, 0
+  index: -1
+aloha_gem_14
+  rotate: false
+  xy: 737, 2538
+  size: 49, 45
+  orig: 49, 45
+  offset: 0, 0
+  index: -1
+aloha_gem_15
+  rotate: false
+  xy: 879, 2530
+  size: 48, 45
+  orig: 48, 45
+  offset: 0, 0
+  index: -1
+aloha_gem_16
+  rotate: false
+  xy: 598, 2596
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+aloha_title_en
+  rotate: false
+  xy: 2, 894
+  size: 1100, 230
+  orig: 1100, 230
+  offset: 0, 0
+  index: -1
+aloha_title_es
+  rotate: false
+  xy: 2, 1128
+  size: 1285, 190
+  orig: 1285, 190
+  offset: 0, 0
+  index: -1
+big_leaf_01
+  rotate: false
+  xy: 1573, 1547
+  size: 179, 235
+  orig: 179, 235
+  offset: 0, 0
+  index: -1
+big_leaf_02
+  rotate: false
+  xy: 1726, 1128
+  size: 209, 150
+  orig: 209, 150
+  offset: 0, 0
+  index: -1
+big_leaf_03
+  rotate: false
+  xy: 1926, 2
+  size: 114, 218
+  orig: 114, 218
+  offset: 0, 0
+  index: -1
+big_leaf_04
+  rotate: false
+  xy: 1573, 1786
+  size: 211, 118
+  orig: 211, 118
+  offset: 0, 0
+  index: -1
+big_leaf_05
+  rotate: false
+  xy: 1530, 1128
+  size: 192, 175
+  orig: 192, 175
+  offset: 0, 0
+  index: -1
+big_leaf_06
+  rotate: false
+  xy: 1699, 676
+  size: 170, 192
+  orig: 170, 192
+  offset: 0, 0
+  index: -1
+big_leaf_07
+  rotate: false
+  xy: 1765, 1908
+  size: 112, 177
+  orig: 112, 177
+  offset: 0, 0
+  index: -1
+big_leaf_08
+  rotate: false
+  xy: 1881, 1963
+  size: 158, 102
+  orig: 158, 102
+  offset: 0, 0
+  index: -1
+big_leaf_09
+  rotate: false
+  xy: 1556, 2036
+  size: 135, 116
+  orig: 135, 116
+  offset: 0, 0
+  index: -1
+big_leaf_10
+  rotate: false
+  xy: 1873, 676
+  size: 168, 98
+  orig: 168, 98
+  offset: 0, 0
+  index: -1
+big_leaf_11
+  rotate: false
+  xy: 2, 2180
+  size: 99, 107
+  orig: 99, 107
+  offset: 0, 0
+  index: -1
+big_leaf_12
+  rotate: false
+  xy: 1035, 1932
+  size: 112, 88
+  orig: 112, 88
+  offset: 0, 0
+  index: -1
+big_leaf_13
+  rotate: false
+  xy: 1788, 1786
+  size: 90, 99
+  orig: 90, 99
+  offset: 0, 0
+  index: -1
+big_leaf_14
+  rotate: false
+  xy: 632, 2050
+  size: 94, 102
+  orig: 94, 102
+  offset: 0, 0
+  index: -1
+big_leaf_15
+  rotate: false
+  xy: 105, 2275
+  size: 99, 107
+  orig: 99, 107
+  offset: 0, 0
+  index: -1
+big_leaf_16
+  rotate: false
+  xy: 685, 2227
+  size: 83, 72
+  orig: 83, 72
+  offset: 0, 0
+  index: -1
+big_leaf_17
+  rotate: false
+  xy: 1997, 778
+  size: 48, 83
+  orig: 48, 83
+  offset: 0, 0
+  index: -1
+big_leaf_18
+  rotate: false
+  xy: 1159, 2194
+  size: 67, 76
+  orig: 67, 76
+  offset: 0, 0
+  index: -1
+big_leaf_19
+  rotate: false
+  xy: 2012, 1547
+  size: 34, 60
+  orig: 34, 60
+  offset: 0, 0
+  index: -1
+big_title_en
+  rotate: false
+  xy: 1169, 456
+  size: 775, 216
+  orig: 775, 216
+  offset: 0, 0
+  index: -1
+big_title_es
+  rotate: false
+  xy: 2, 1741
+  size: 1168, 187
+  orig: 1168, 187
+  offset: 0, 0
+  index: -1
+coin_01
+  rotate: false
+  xy: 1396, 2
+  size: 272, 265
+  orig: 272, 265
+  offset: 0, 0
+  index: -1
+coin_02
+  rotate: false
+  xy: 1672, 2
+  size: 250, 256
+  orig: 250, 256
+  offset: 0, 0
+  index: -1
+coin_03
+  rotate: false
+  xy: 1291, 1128
+  size: 235, 185
+  orig: 235, 185
+  offset: 0, 0
+  index: -1
+coin_04
+  rotate: false
+  xy: 1672, 262
+  size: 244, 187
+  orig: 244, 187
+  offset: 0, 0
+  index: -1
+coin_05
+  rotate: false
+  xy: 1373, 1547
+  size: 196, 218
+  orig: 196, 218
+  offset: 0, 0
+  index: -1
+coin_06
+  rotate: false
+  xy: 1373, 1769
+  size: 196, 209
+  orig: 196, 209
+  offset: 0, 0
+  index: -1
+coin_07
+  rotate: false
+  xy: 1525, 676
+  size: 170, 197
+  orig: 170, 197
+  offset: 0, 0
+  index: -1
+coin_08
+  rotate: false
+  xy: 1883, 1776
+  size: 146, 183
+  orig: 146, 183
+  offset: 0, 0
+  index: -1
+coin_09
+  rotate: false
+  xy: 1573, 1908
+  size: 188, 124
+  orig: 188, 124
+  offset: 0, 0
+  index: -1
+coin_10
+  rotate: false
+  xy: 1518, 271
+  size: 145, 145
+  orig: 145, 145
+  offset: 0, 0
+  index: -1
+max_flower_01
+  rotate: false
+  xy: 208, 2285
+  size: 97, 95
+  orig: 97, 95
+  offset: 0, 0
+  index: -1
+max_flower_02
+  rotate: false
+  xy: 1444, 2076
+  size: 83, 86
+  orig: 83, 86
+  offset: 0, 0
+  index: -1
+max_flower_03
+  rotate: false
+  xy: 1467, 2309
+  size: 71, 72
+  orig: 71, 72
+  offset: 0, 0
+  index: -1
+max_flower_04
+  rotate: false
+  xy: 1230, 2262
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+max_flower_05
+  rotate: false
+  xy: 448, 2383
+  size: 60, 66
+  orig: 60, 66
+  offset: 0, 0
+  index: -1
+max_flower_06
+  rotate: false
+  xy: 74, 2465
+  size: 64, 58
+  orig: 64, 58
+  offset: 0, 0
+  index: -1
+max_flower_07
+  rotate: false
+  xy: 394, 2331
+  size: 44, 45
+  orig: 44, 45
+  offset: 0, 0
+  index: -1
+max_gem_01
+  rotate: false
+  xy: 705, 1932
+  size: 104, 114
+  orig: 104, 114
+  offset: 0, 0
+  index: -1
+max_gem_02
+  rotate: false
+  xy: 1961, 886
+  size: 85, 93
+  orig: 85, 93
+  offset: 0, 0
+  index: -1
+max_gem_03
+  rotate: false
+  xy: 815, 2135
+  size: 84, 84
+  orig: 84, 84
+  offset: 0, 0
+  index: -1
+max_gem_04
+  rotate: false
+  xy: 730, 2050
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+max_gem_05
+  rotate: false
+  xy: 815, 2223
+  size: 74, 81
+  orig: 74, 81
+  offset: 0, 0
+  index: -1
+max_gem_06
+  rotate: false
+  xy: 913, 2124
+  size: 81, 90
+  orig: 81, 90
+  offset: 0, 0
+  index: -1
+max_gem_07
+  rotate: false
+  xy: 596, 2156
+  size: 85, 78
+  orig: 85, 78
+  offset: 0, 0
+  index: -1
+max_gem_08
+  rotate: false
+  xy: 442, 2299
+  size: 72, 80
+  orig: 72, 80
+  offset: 0, 0
+  index: -1
+max_gem_09
+  rotate: false
+  xy: 990, 2281
+  size: 66, 67
+  orig: 66, 67
+  offset: 0, 0
+  index: -1
+max_gem_10
+  rotate: false
+  xy: 1155, 2346
+  size: 66, 70
+  orig: 66, 70
+  offset: 0, 0
+  index: -1
+max_gem_11
+  rotate: false
+  xy: 650, 2375
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+max_gem_12
+  rotate: false
+  xy: 741, 2367
+  size: 57, 62
+  orig: 57, 62
+  offset: 0, 0
+  index: -1
+max_gem_13
+  rotate: false
+  xy: 935, 2420
+  size: 56, 54
+  orig: 56, 54
+  offset: 0, 0
+  index: -1
+max_gem_14
+  rotate: false
+  xy: 584, 2378
+  size: 54, 59
+  orig: 54, 59
+  offset: 0, 0
+  index: -1
+max_gem_15
+  rotate: false
+  xy: 711, 2433
+  size: 48, 56
+  orig: 48, 56
+  offset: 0, 0
+  index: -1
+max_gem_16
+  rotate: false
+  xy: 448, 2453
+  size: 47, 51
+  orig: 47, 51
+  offset: 0, 0
+  index: -1
+max_gem_17
+  rotate: false
+  xy: 631, 2490
+  size: 47, 51
+  orig: 47, 51
+  offset: 0, 0
+  index: -1
+max_gem_18
+  rotate: false
+  xy: 351, 2467
+  size: 44, 43
+  orig: 44, 43
+  offset: 0, 0
+  index: -1
+max_gem_19
+  rotate: false
+  xy: 1775, 2264
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+max_gem_20
+  rotate: false
+  xy: 1968, 224
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+max_gem_21
+  rotate: false
+  xy: 1926, 224
+  size: 38, 33
+  orig: 38, 33
+  offset: 0, 0
+  index: -1
+max_gem_22
+  rotate: false
+  xy: 2014, 618
+  size: 32, 31
+  orig: 32, 31
+  offset: 0, 0
+  index: -1
+max_gem_23
+  rotate: false
+  xy: 253, 2463
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+max_gem_24
+  rotate: false
+  xy: 1498, 2166
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+max_gem_25
+  rotate: false
+  xy: 650, 2321
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+max_gem_26
+  rotate: false
+  xy: 1125, 2348
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+max_petal_01
+  rotate: false
+  xy: 1948, 618
+  size: 62, 54
+  orig: 62, 54
+  offset: 0, 0
+  index: -1
+max_petal_02
+  rotate: false
+  xy: 1961, 1081
+  size: 54, 43
+  orig: 54, 43
+  offset: 0, 0
+  index: -1
+max_petal_03
+  rotate: false
+  xy: 735, 2587
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1
+max_petal_04
+  rotate: false
+  xy: 499, 2500
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+max_petal_05
+  rotate: false
+  xy: 817, 2498
+  size: 58, 38
+  orig: 58, 38
+  offset: 0, 0
+  index: -1
+max_petal_06
+  rotate: false
+  xy: 648, 2590
+  size: 52, 40
+  orig: 52, 40
+  offset: 0, 0
+  index: -1
+max_petal_07
+  rotate: false
+  xy: 1518, 420
+  size: 43, 30
+  orig: 43, 30
+  offset: 0, 0
+  index: -1
+max_petal_08
+  rotate: false
+  xy: 1565, 420
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+max_petal_09
+  rotate: false
+  xy: 1498, 2201
+  size: 29, 22
+  orig: 29, 22
+  offset: 0, 0
+  index: -1
+max_petal_10
+  rotate: false
+  xy: 1920, 392
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+max_title_en
+  rotate: false
+  xy: 1106, 894
+  size: 851, 230
+  orig: 851, 230
+  offset: 0, 0
+  index: -1
+max_title_es
+  rotate: false
+  xy: 2, 2
+  size: 1390, 225
+  orig: 1390, 225
+  offset: 0, 0
+  index: -1
+mega_flower_01
+  rotate: false
+  xy: 2, 1932
+  size: 118, 120
+  orig: 118, 120
+  offset: 0, 0
+  index: -1
+mega_flower_02
+  rotate: false
+  xy: 2, 2056
+  size: 110, 120
+  orig: 110, 120
+  offset: 0, 0
+  index: -1
+mega_flower_03
+  rotate: false
+  xy: 124, 1932
+  size: 119, 118
+  orig: 119, 118
+  offset: 0, 0
+  index: -1
+mega_flower_04
+  rotate: false
+  xy: 589, 1932
+  size: 112, 107
+  orig: 112, 107
+  offset: 0, 0
+  index: -1
+mega_flower_05
+  rotate: false
+  xy: 239, 2059
+  size: 107, 106
+  orig: 107, 106
+  offset: 0, 0
+  index: -1
+mega_flower_06
+  rotate: false
+  xy: 998, 2191
+  size: 83, 86
+  orig: 83, 86
+  offset: 0, 0
+  index: -1
+mega_flower_07
+  rotate: false
+  xy: 1233, 2187
+  size: 76, 71
+  orig: 76, 71
+  offset: 0, 0
+  index: -1
+mega_flower_08
+  rotate: false
+  xy: 1085, 2194
+  size: 70, 73
+  orig: 70, 73
+  offset: 0, 0
+  index: -1
+mega_leaf_01
+  rotate: false
+  xy: 1151, 2005
+  size: 92, 100
+  orig: 92, 100
+  offset: 0, 0
+  index: -1
+mega_leaf_02
+  rotate: false
+  xy: 1012, 2120
+  size: 111, 67
+  orig: 111, 67
+  offset: 0, 0
+  index: -1
+mega_leaf_03
+  rotate: false
+  xy: 394, 2383
+  size: 50, 80
+  orig: 50, 80
+  offset: 0, 0
+  index: -1
+mega_leaf_04
+  rotate: false
+  xy: 584, 2321
+  size: 62, 53
+  orig: 62, 53
+  offset: 0, 0
+  index: -1
+mega_leaf_05
+  rotate: false
+  xy: 1820, 2089
+  size: 55, 73
+  orig: 55, 73
+  offset: 0, 0
+  index: -1
+mega_leaf_06
+  rotate: false
+  xy: 906, 2478
+  size: 57, 48
+  orig: 57, 48
+  offset: 0, 0
+  index: -1
+mega_leaf_07
+  rotate: false
+  xy: 682, 2493
+  size: 51, 44
+  orig: 51, 44
+  offset: 0, 0
+  index: -1
+mega_petal_01
+  rotate: false
+  xy: 361, 1932
+  size: 111, 112
+  orig: 111, 112
+  offset: 0, 0
+  index: -1
+mega_petal_02
+  rotate: false
+  xy: 684, 2303
+  size: 53, 68
+  orig: 53, 68
+  offset: 0, 0
+  index: -1
+mega_petal_03
+  rotate: false
+  xy: 1313, 2240
+  size: 75, 71
+  orig: 75, 71
+  offset: 0, 0
+  index: -1
+mega_petal_04
+  rotate: false
+  xy: 1695, 2219
+  size: 76, 72
+  orig: 76, 72
+  offset: 0, 0
+  index: -1
+mega_petal_05
+  rotate: false
+  xy: 1339, 2166
+  size: 78, 70
+  orig: 78, 70
+  offset: 0, 0
+  index: -1
+mega_petal_06
+  rotate: false
+  xy: 1052, 2470
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+mega_petal_07
+  rotate: false
+  xy: 1052, 2422
+  size: 66, 44
+  orig: 66, 44
+  offset: 0, 0
+  index: -1
+mega_petal_08
+  rotate: false
+  xy: 598, 2545
+  size: 46, 47
+  orig: 46, 47
+  offset: 0, 0
+  index: -1
+mega_petal_09
+  rotate: false
+  xy: 790, 2540
+  size: 47, 45
+  orig: 47, 45
+  offset: 0, 0
+  index: -1
+mega_petal_10
+  rotate: false
+  xy: 772, 2227
+  size: 38, 42
+  orig: 38, 42
+  offset: 0, 0
+  index: -1
+mega_title_en
+  rotate: false
+  xy: 1097, 1322
+  size: 943, 221
+  orig: 943, 221
+  offset: 0, 0
+  index: -1
+mega_title_es
+  rotate: false
+  xy: 2, 1547
+  size: 1171, 190
+  orig: 1171, 190
+  offset: 0, 0
+  index: -1
+super_leaf_01
+  rotate: false
+  xy: 1177, 1547
+  size: 192, 256
+  orig: 192, 256
+  offset: 0, 0
+  index: -1
+super_leaf_02
+  rotate: false
+  xy: 1289, 271
+  size: 225, 164
+  orig: 225, 164
+  offset: 0, 0
+  index: -1
+super_leaf_03
+  rotate: false
+  xy: 1174, 1807
+  size: 187, 194
+  orig: 187, 194
+  offset: 0, 0
+  index: -1
+super_leaf_04
+  rotate: false
+  xy: 1756, 1547
+  size: 123, 235
+  orig: 123, 235
+  offset: 0, 0
+  index: -1
+super_leaf_05
+  rotate: false
+  xy: 1313, 676
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+super_leaf_06
+  rotate: false
+  xy: 1883, 1547
+  size: 125, 225
+  orig: 125, 225
+  offset: 0, 0
+  index: -1
+super_leaf_07
+  rotate: false
+  xy: 1365, 1982
+  size: 187, 90
+  orig: 187, 90
+  offset: 0, 0
+  index: -1
+super_leaf_08
+  rotate: false
+  xy: 501, 2048
+  size: 127, 90
+  orig: 127, 90
+  offset: 0, 0
+  index: -1
+super_leaf_09
+  rotate: false
+  xy: 1939, 1128
+  size: 99, 154
+  orig: 99, 154
+  offset: 0, 0
+  index: -1
+super_leaf_10
+  rotate: false
+  xy: 247, 1932
+  size: 110, 123
+  orig: 110, 123
+  offset: 0, 0
+  index: -1
+super_leaf_11
+  rotate: false
+  xy: 361, 2048
+  size: 136, 86
+  orig: 136, 86
+  offset: 0, 0
+  index: -1
+super_leaf_12
+  rotate: false
+  xy: 124, 2054
+  size: 111, 121
+  orig: 111, 121
+  offset: 0, 0
+  index: -1
+super_leaf_13
+  rotate: false
+  xy: 350, 2138
+  size: 128, 88
+  orig: 128, 88
+  offset: 0, 0
+  index: -1
+super_leaf_14
+  rotate: false
+  xy: 442, 2231
+  size: 92, 64
+  orig: 92, 64
+  offset: 0, 0
+  index: -1
+super_leaf_15
+  rotate: false
+  xy: 730, 2135
+  size: 81, 88
+  orig: 81, 88
+  offset: 0, 0
+  index: -1
+super_leaf_16
+  rotate: false
+  xy: 1623, 2156
+  size: 68, 83
+  orig: 68, 83
+  offset: 0, 0
+  index: -1
+super_leaf_17
+  rotate: false
+  xy: 549, 2543
+  size: 45, 51
+  orig: 45, 51
+  offset: 0, 0
+  index: -1
+super_petal_01
+  rotate: false
+  xy: 342, 2230
+  size: 96, 97
+  orig: 96, 97
+  offset: 0, 0
+  index: -1
+super_petal_02
+  rotate: false
+  xy: 1247, 2005
+  size: 101, 88
+  orig: 101, 88
+  offset: 0, 0
+  index: -1
+super_petal_03
+  rotate: false
+  xy: 1352, 2076
+  size: 88, 86
+  orig: 88, 86
+  offset: 0, 0
+  index: -1
+super_petal_04
+  rotate: false
+  xy: 309, 2331
+  size: 81, 71
+  orig: 81, 71
+  offset: 0, 0
+  index: -1
+super_petal_05
+  rotate: false
+  xy: 1498, 2241
+  size: 81, 64
+  orig: 81, 64
+  offset: 0, 0
+  index: -1
+super_petal_06
+  rotate: false
+  xy: 1301, 2387
+  size: 72, 62
+  orig: 72, 62
+  offset: 0, 0
+  index: -1
+super_petal_07
+  rotate: false
+  xy: 1125, 2420
+  size: 60, 68
+  orig: 60, 68
+  offset: 0, 0
+  index: -1
+super_petal_08
+  rotate: false
+  xy: 518, 2318
+  size: 62, 66
+  orig: 62, 66
+  offset: 0, 0
+  index: -1
+super_petal_09
+  rotate: false
+  xy: 183, 2463
+  size: 66, 58
+  orig: 66, 58
+  offset: 0, 0
+  index: -1
+super_petal_10
+  rotate: false
+  xy: 869, 2370
+  size: 62, 56
+  orig: 62, 56
+  offset: 0, 0
+  index: -1
+super_petal_11
+  rotate: false
+  xy: 967, 2352
+  size: 66, 64
+  orig: 66, 64
+  offset: 0, 0
+  index: -1
+super_petal_12
+  rotate: false
+  xy: 1695, 2036
+  size: 62, 47
+  orig: 62, 47
+  offset: 0, 0
+  index: -1
+super_title_en
+  rotate: false
+  xy: 2, 1322
+  size: 1091, 221
+  orig: 1091, 221
+  offset: 0, 0
+  index: -1
+super_title_es
+  rotate: false
+  xy: 2, 231
+  size: 1283, 221
+  orig: 1283, 221
+  offset: 0, 0
+  index: -1
+ultra_flower_01
+  rotate: false
+  xy: 1820, 2199
+  size: 118, 122
+  orig: 118, 122
+  offset: 0, 0
+  index: -1
+ultra_flower_02
+  rotate: false
+  xy: 1873, 778
+  size: 120, 104
+  orig: 120, 104
+  offset: 0, 0
+  index: -1
+ultra_flower_03
+  rotate: false
+  xy: 1942, 2199
+  size: 102, 122
+  orig: 102, 122
+  offset: 0, 0
+  index: -1
+ultra_flower_04
+  rotate: false
+  xy: 239, 2169
+  size: 99, 112
+  orig: 99, 112
+  offset: 0, 0
+  index: -1
+ultra_flower_05
+  rotate: false
+  xy: 116, 2179
+  size: 118, 92
+  orig: 118, 92
+  offset: 0, 0
+  index: -1
+ultra_flower_06
+  rotate: false
+  xy: 1035, 2024
+  size: 100, 92
+  orig: 100, 92
+  offset: 0, 0
+  index: -1
+ultra_flower_07
+  rotate: false
+  xy: 1247, 2097
+  size: 88, 86
+  orig: 88, 86
+  offset: 0, 0
+  index: -1
+ultra_flower_08
+  rotate: false
+  xy: 1421, 2166
+  size: 73, 73
+  orig: 73, 73
+  offset: 0, 0
+  index: -1
+ultra_flower_09
+  rotate: false
+  xy: 1085, 2271
+  size: 66, 73
+  orig: 66, 73
+  offset: 0, 0
+  index: -1
+ultra_flower_10
+  rotate: false
+  xy: 1392, 2243
+  size: 71, 73
+  orig: 71, 73
+  offset: 0, 0
+  index: -1
+ultra_gem_01
+  rotate: false
+  xy: 1695, 2089
+  size: 121, 126
+  orig: 121, 126
+  offset: 0, 0
+  index: -1
+ultra_gem_02
+  rotate: false
+  xy: 2, 2291
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+ultra_gem_03
+  rotate: false
+  xy: 1139, 2109
+  size: 90, 81
+  orig: 90, 81
+  offset: 0, 0
+  index: -1
+ultra_gem_04
+  rotate: false
+  xy: 1379, 2320
+  size: 66, 68
+  orig: 66, 68
+  offset: 0, 0
+  index: -1
+ultra_gem_05
+  rotate: false
+  xy: 103, 2386
+  size: 76, 75
+  orig: 76, 75
+  offset: 0, 0
+  index: -1
+ultra_gem_06
+  rotate: false
+  xy: 642, 2436
+  size: 52, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+ultra_gem_07
+  rotate: false
+  xy: 995, 2420
+  size: 53, 56
+  orig: 53, 56
+  offset: 0, 0
+  index: -1
+ultra_gem_08
+  rotate: false
+  xy: 682, 2541
+  size: 49, 45
+  orig: 49, 45
+  offset: 0, 0
+  index: -1
+ultra_gem_09
+  rotate: false
+  xy: 763, 2489
+  size: 50, 45
+  orig: 50, 45
+  offset: 0, 0
+  index: -1
+ultra_leaf_01
+  rotate: false
+  xy: 2, 2395
+  size: 68, 81
+  orig: 68, 81
+  offset: 0, 0
+  index: -1
+ultra_leaf_02
+  rotate: false
+  xy: 893, 2305
+  size: 70, 61
+  orig: 70, 61
+  offset: 0, 0
+  index: -1
+ultra_leaf_03
+  rotate: false
+  xy: 618, 2238
+  size: 62, 79
+  orig: 62, 79
+  offset: 0, 0
+  index: -1
+ultra_leaf_04
+  rotate: false
+  xy: 2, 2480
+  size: 50, 73
+  orig: 50, 73
+  offset: 0, 0
+  index: -1
+ultra_leaf_05
+  rotate: false
+  xy: 567, 2492
+  size: 50, 47
+  orig: 50, 47
+  offset: 0, 0
+  index: -1
+ultra_leaf_06
+  rotate: false
+  xy: 858, 2430
+  size: 44, 64
+  orig: 44, 64
+  offset: 0, 0
+  index: -1
+ultra_petal_01
+  rotate: false
+  xy: 741, 2303
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+ultra_petal_02
+  rotate: false
+  xy: 805, 2308
+  size: 60, 59
+  orig: 60, 59
+  offset: 0, 0
+  index: -1
+ultra_petal_03
+  rotate: false
+  xy: 802, 2371
+  size: 62, 55
+  orig: 62, 55
+  offset: 0, 0
+  index: -1
+ultra_petal_04
+  rotate: false
+  xy: 512, 2388
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+ultra_petal_05
+  rotate: false
+  xy: 967, 2480
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+ultra_petal_06
+  rotate: false
+  xy: 573, 2441
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+ultra_petal_07
+  rotate: false
+  xy: 399, 2467
+  size: 45, 40
+  orig: 45, 40
+  offset: 0, 0
+  index: -1
+ultra_petal_08
+  rotate: false
+  xy: 1775, 2219
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+ultra_petal_09
+  rotate: false
+  xy: 685, 2156
+  size: 40, 43
+  orig: 40, 43
+  offset: 0, 0
+  index: -1
+ultra_title_en
+  rotate: false
+  xy: 2, 456
+  size: 1163, 235
+  orig: 1163, 235
+  offset: 0, 0
+  index: -1
+ultra_title_es
+  rotate: false
+  xy: 2, 695
+  size: 1307, 195
+  orig: 1307, 195
+  offset: 0, 0
+  index: -1
+
+tiki_bigwin_2.png
+size: 1023, 587
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+aloha_title_glow_en
+  rotate: false
+  xy: 537, 429
+  size: 241, 57
+  orig: 247, 65
+  offset: 3, 4
+  index: -1
+aloha_title_glow_es
+  rotate: false
+  xy: 537, 374
+  size: 279, 51
+  orig: 285, 57
+  offset: 3, 3
+  index: -1
+big_title_glow_en
+  rotate: false
+  xy: 842, 194
+  size: 173, 55
+  orig: 179, 62
+  offset: 3, 3
+  index: -1
+big_title_glow_es
+  rotate: false
+  xy: 2, 536
+  size: 255, 49
+  orig: 261, 56
+  offset: 3, 4
+  index: -1
+flash
+  rotate: false
+  xy: 537, 2
+  size: 189, 189
+  orig: 205, 205
+  offset: 8, 8
+  index: -1
+fx_leaf
+  rotate: false
+  xy: 885, 490
+  size: 50, 77
+  orig: 96, 96
+  offset: 23, 9
+  index: -1
+fx_particle
+  rotate: false
+  xy: 730, 2
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+fx_star
+  rotate: false
+  xy: 797, 490
+  size: 84, 80
+  orig: 96, 96
+  offset: 6, 12
+  index: -1
+glint
+  rotate: false
+  xy: 842, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+max_title_glow_en
+  rotate: false
+  xy: 825, 316
+  size: 189, 57
+  orig: 195, 65
+  offset: 3, 4
+  index: -1
+max_title_glow_es
+  rotate: false
+  xy: 537, 195
+  size: 301, 56
+  orig: 307, 64
+  offset: 3, 4
+  index: -1
+mega_title_glow_en
+  rotate: false
+  xy: 795, 255
+  size: 208, 57
+  orig: 214, 64
+  offset: 3, 3
+  index: -1
+mega_title_glow_es
+  rotate: false
+  xy: 537, 490
+  size: 256, 50
+  orig: 262, 57
+  offset: 3, 4
+  index: -1
+shine
+  rotate: false
+  xy: 2, 2
+  size: 531, 530
+  orig: 531, 530
+  offset: 0, 0
+  index: -1
+super_title_glow_en
+  rotate: false
+  xy: 782, 429
+  size: 239, 57
+  orig: 245, 64
+  offset: 3, 3
+  index: -1
+super_title_glow_es
+  rotate: false
+  xy: 730, 134
+  size: 279, 56
+  orig: 285, 64
+  offset: 3, 4
+  index: -1
+ultra_title_glow_en
+  rotate: false
+  xy: 537, 255
+  size: 254, 59
+  orig: 260, 66
+  offset: 3, 3
+  index: -1
+ultra_title_glow_es
+  rotate: false
+  xy: 537, 318
+  size: 284, 52
+  orig: 290, 58
+  offset: 3, 3
+  index: -1

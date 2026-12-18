@@ -1,0 +1,34 @@
+<div id='<%= id_paytable_container %>' class='w-full h-full'
+  <%= menu_title %>='paytable' <%= menu_height %>='90%' <%= menu_width %>='80%'>
+  <div id='<%= id_paytable_scroll_container %>'
+    class='overflow-y-scroll justify-items-center flex flex-row flex-wrap content-start
+     justify-around items-stretch'
+    style='height: calc(100% - 4rem);'>
+    <style>
+      .lookupCell {
+        color: gold;
+        font-size: 25px;
+        font-style: italic;
+        font-weight: 600;
+      }
+      .payCell {
+        color: white;
+        padding-left: 10px;
+        font-size: 25px;
+        font-weight: 500;
+      }
+    </style>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class='w-full' height="2px" width="100%">
+    <line x1="0" y1="0" x2="100%" y2="0" style="stroke:#F59E0B;stroke-width:2" />
+  </svg>
+  <div class='content-center justify-center flex w-full ' style='height: 4rem'>
+    <button id='<%= id_paytable_close_button %>' class='size-16 h-full'>
+      <svg width='100%' height='100%'
+        class='origin-center p-3 hover:scale-105 hover:cursor-pointer active:scale-95'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' width='100%'
+          height='100%' />
+      </svg>
+    </button>
+  </div>
+</div>

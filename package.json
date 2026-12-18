@@ -1,0 +1,20 @@
+{
+  "name": "g4-tiki-chomp",
+  "private": true,
+  "workspaces": [
+    "game",
+    "kumu",
+    "hacksaw",
+    "assets",
+    "3d"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd game start:kms",
+    "start:kms": "bun run --cwd game start:kms",
+    "dev:kms": "bun run --cwd game start:kms",
+    "build:kms:staging": "NODE_ENV=staging PROVIDER=aloha KMS=1 bun run --cwd game vite build --mode staging --outDir ../dist",
+    "build:kms:prod": "NODE_ENV=production PROVIDER=aloha KMS=1 bun run --cwd game vite build --mode production --outDir ../dist",
+    "deploy:aloha": "bun kumu/tools/run-game-deploy.mjs",
+    "lint": "bun run --cwd game lint && bun run --cwd 3d lint && bun run --cwd kumu lint && bun run --cwd hacksaw lint"
+  }
+}

@@ -1,0 +1,88 @@
+<div id='<%= id_rules_container %>' class='w-full h-full'
+  <%= menu_title %>='game_rules' <%= menu_height %>='90%' <%= menu_width %>='80%'>
+
+  <div class='text-center text-5xl text-yellow-300 font-bold content-center'
+    style='height: 4rem'>
+    <%= rules_title_text %>
+  </div>
+
+  <div id='id_scroll_container'
+    class='overflow-y-scroll justify-items-center px-2'
+    style='height: calc(100% - 8rem); color: white; text-align: justify;'>
+
+    <style>
+
+      h3.rule-heading {
+        font-size: 2rem;
+        line-height: 2rem;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        font-weight: 600
+      }
+
+      h4.rule-heading{
+        font-size: 1.6rem;
+        line-height: 1.8rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-weight: 400
+      }
+
+      .rules_title3 {
+        font-size: 1.2rem;
+        line-height: 2rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      }
+
+      .rule-block {
+        font-size: 1rem;
+        line-height: 2rem;
+      }
+      .rule-list-item{
+        list-style-type: circle;
+        margin-left: 20px;
+      }
+      .rule-list-indent-item{
+        list-style-type: disc ;
+        margin-left: 40px;
+      }
+      .rule-list-indent-2-item{
+        list-style-type: square ;
+        margin-left: 60px;
+      }
+      .rule-table-view {
+        border: 2px solid white;
+      }
+      .rule-cell-line {
+        border: 1px solid white;
+        text-align: center;
+      } 
+    </style>
+
+    <div class="px-8 w-full">
+      <%- rules_content %>
+    </div>
+  </div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class='w-full' height="2px" width="100%">
+    <line x1="0" y1="0" x2="100%" y2="0" style="stroke:#F59E0B;stroke-width:2" />
+  </svg>
+
+  <div class='content-center justify-center flex w-full ' style='height: 4rem'>
+
+    <button id='<%= id_rule_close_button %>' class='size-16 h-full'>
+
+      <svg width='100%' height='100%'
+        class='origin-center p-3 hover:scale-105 hover:cursor-pointer active:scale-95'>
+
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' width='100%'
+          height='100%' />
+
+      </svg>
+
+    </button>
+
+  </div>
+
+</div>

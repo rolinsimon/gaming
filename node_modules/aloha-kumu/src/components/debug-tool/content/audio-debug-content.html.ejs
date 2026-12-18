@@ -1,0 +1,55 @@
+<div id='<%= content_id %>' class='w-full h-full dsflex flex-row gap-4' 
+<%= content_title %>="audio">
+    
+    <style>
+      .cellTitleAudio {
+        border: 1px solid #15803d;
+        text-align: center;
+        padding-left: 2px;
+        padding-right: 2px;
+      } 
+      .cellAction {
+        border-style:solid;border-width: 1px 0px 1px 0px;border-color: #15803d;
+        justify-content: center;
+      } 
+    </style>
+    <div class='w-full h-[92%] flex overflow-y-scroll justify-items-center px-2'>
+        <table id='<%= audio_table_id %>' class='w-full h-full flex'>
+            <tbody>
+                <tr class='border border-green-700'>
+                    <th class='cellTitleAudio'>Sound Name</th>
+                    <th class='cellTitleAudio'>Type</th>
+                    <th class='cellTitleAudio'>Commands</th>
+                    <th class='cellTitleAudio'>Actions</th>
+                    </table>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class='w-full h-[3rem] flex justify-items-center items-center px-2 mt-2'>
+      <div class='h-full flex-1 flex flex-row items-center my-2 mx-8'>
+          <input type='checkbox' id='<%= use_custom_file_input_id %>' name='useCustomAudioFile' class='reverseHacksawFormat mr-2'>
+          </input>
+          <label for='useCustomAudioFile' class='mx-4'>Use Custom Audio File</label>
+        <button
+          type='button'
+          id='<%= refresh_audio_file_btn_id %>'
+          class=' flex text-white hover:text-green-700 border border-white hover:bg-gray-800 font-medium rounded-lg text-sm px-2 py-2 text-center'
+            style="display: none;"
+          >Refesh
+        </button>
+      </div>
+      <button
+        type='button'
+        id='<%= validate_audio_config_id %>'
+        class='flex-1 text-white hover:text-green-700 border border-white hover:bg-gray-800 font-medium rounded-lg text-sm px-2 py-2 text-center my-2 mx-8'
+    >Validate Config
+    </button>
+    <button
+        type='button'
+        id='<%= reset_audio_config_id %>'
+        class='flex-1 text-white hover:text-green-700 border border-white hover:bg-gray-800 font-medium rounded-lg text-sm px-2 py-2 text-center my-2 mx-8'
+    >Reset To Code & Reload
+    </button>
+    </div>
+</div>

@@ -1,0 +1,77 @@
+{
+  "name": "aloha-kumu",
+  "version": "2.30.2",
+  "description": "Slot game framework by Aloha Gaming",
+  "main": "index.js",
+  "scripts": {
+    "typedoc-config": "node ./tools/build-typedoc-config.mjs ./src",
+    "typedoc": "bun run typedoc-config && bunx typedoc",
+    "typedoc:check": "bun run typedoc-config && bunx typedoc --emit none",
+    "lint": "eslint ./src/ && bun run typedoc:check",
+    "lint-fix": "eslint ./src/ --fix",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "test -d .git && husky || echo 'Not a git repo, skipping husky'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com/aloha-gaming/game-clients/aloha-kumu.git"
+  },
+  "author": "Luke Trimby",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/aloha-gaming/game-clients/aloha-kumu/issues"
+  },
+  "homepage": "https://gitlab.com/aloha-gaming/game-clients/aloha-kumu#readme",
+  "peerDependencies": {
+    "@babylonjs/core": "8.55.3",
+    "@babylonjs/loaders": "8.55.3",
+    "@babylonjs/materials": "8.55.3",
+    "@babylonjs/serializers": "8.55.3",
+    "@esotericsoftware/spine-pixi-v8": "4.3.13",
+    "axios": "^1.7.7",
+    "eventemitter3": "^5.0.1",
+    "gsap": "^3.12.7",
+    "howler": "^2.2.4",
+    "oxipng": "1.0.1",
+    "pixi.js": "^8.12.0",
+    "stats.js": "^0.17.0",
+    "ua-parser-js": "^2.0.5"
+  },
+  "devDependencies": {
+    "@babylonjs/core": "8.55.3",
+    "@babylonjs/gui": "8.55.3",
+    "@babylonjs/gui-editor": "8.55.3",
+    "@babylonjs/inspector": "^7.54.0",
+    "@babylonjs/loaders": "8.55.3",
+    "@babylonjs/materials": "8.55.3",
+    "@babylonjs/node-editor": "8.55.3",
+    "@babylonjs/serializers": "8.55.3",
+    "@eslint/js": "^9.14.0",
+    "@pixi/devtools": "^2.0.1",
+    "@types/howler": "^2.2.12",
+    "@types/stats": "^0.16.30",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "eslint": "^9.14.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-tsdoc": "^0.4.0",
+    "eventemitter3": "^5.0.1",
+    "file": "^0.2.2",
+    "glob": "^11.0.1",
+    "globals": "^15.12.0",
+    "gsap": "^3.12.7",
+    "howler": "^2.2.4",
+    "husky": "^9.1.6",
+    "opentype.js": "^1.3.4",
+    "pixi.js": "^8.12.0",
+    "stats.js": "^0.17.0",
+    "typedoc": "^0.27.6",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.14.0",
+    "ua-parser-js": "^2.0.5"
+  },
+  "dependencies": {
+    "@types/node": "^25.6.0",
+    "@types/stats.js": "^0.17.4"
+  }
+}

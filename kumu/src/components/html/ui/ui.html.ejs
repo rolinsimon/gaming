@@ -1,0 +1,272 @@
+<div id='<%= id_ui_container %>'
+  class='fixed top-0 left-0 w-full h-full p-2 pointer-events-none text-white font-semibold'
+  style='text-shadow: 1px 1px 2px black'>
+  <style>
+    @media screen and (orientation: portrait) {
+      .ui-secondary-button {
+        height:
+          4rem;
+        width: 4rem;
+        margin-right: 0.3rem;
+        margin-left: 0.3rem;
+      }
+
+      .<%=spin_class %> {
+        height: 12rem;
+        width: 100%
+      }
+
+      .<%=buy_button_class %> {
+        height: 6rem;
+        width: 100%
+      }
+    }
+
+    @media screen and (orientation: landscape) {
+      .ui-secondary-button {
+        height: 100%;
+        width: 4rem
+      }
+
+      .<%=spin_class %> {
+        height: 100%;
+        width: 10rem
+      }
+
+      .<%=buy_button_class %> {
+        height: 100%;
+        width: 8rem
+      }
+    }
+  </style>
+
+  <div id='kumu-ui-portrait' class='landscape:hidden w-full h-full flex-col'>
+    <div class='h-[10%] absolute bottom-4 left-4'>
+    </div>
+    <!-- Time -->
+    <div class='h-[10%] absolute top-4 right-4 flex flex-col items-end'>
+      <span class='<%= time_class %>'></span>
+      <!-- <img src='<%= src_img_logo %>' class='h-[8rem]' /> -->
+    </div>
+
+    <!-- FS meter -->
+    <div class='h-[10%] w-full flex absolute top-4'>
+      <div class='w-full flex <%= fs_container_class %> justify-center text-3xl'
+        style='display: none; font-size: min(1.7rem,3.5vw)'>
+        <span>
+          <%= fs_title %>&nbsp;
+        </span>
+        <span class='<%= fs_class %>'></span>
+      </div>
+    </div>
+    <div class='w-full flex items-end pointer-events-auto absolute bottom-4'>
+      <div class='w-1/3 flex items-center justify-center flex-col'>
+
+        <!-- Total Bet BUTTONS -->
+        <div class='w-3/4 flex justify-evenly'>
+          <div class='ui-secondary-button flex items-center justify-center'>
+            <button class='<%= stake_down_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_minus' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+          <div class='ui-secondary-button flex items-center justify-center'>
+            <button class='<%= stake_up_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_plus' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Total Bet Texts -->
+        <div class='mb-[2%] whitespace-nowrap'>
+          <!-- Total Bet Title -->
+          <div class='flex justify-center'>
+            <p class='<%= total_bet_title_class %>'>
+              <%= total_bet_title %>
+            </p>
+          </div>
+          <!-- Total Bet Value -->
+          <div class='flex justify-center'>
+            <p class='text-3xl <%= total_bet_class %>' style='font-size: min(1.7rem,3.5vw)'></p>
+          </div>
+        </div>
+        <!-- Balance -->
+        <div class='w-full flex justify-evenly mt-[2%] text-3xl' style='font-size: min(1.7rem,3.5vw)'>
+          <span>
+            <%= balance_title %>&nbsp;
+          </span>
+          <span class='<%= balance_class %>'></span>
+        </div>
+      </div>
+      <div class='w-1/3 flex items-center justify-center flex-col relative'>
+        <button class='<%= spin_class %>
+            pointer-events-auto w-full aspect-square rounded-full flex items-center relative'>
+          <svg width='100%' height='50%'
+            class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95 focus:scale-95 rounded-full'>
+            <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_spin' width='100%' height='100%' />
+            <use class='<%= autoplay_infinity_class %>'
+              xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_infinity_black' width='100%' height='100%' />
+          </svg>
+          <div
+            class='<%= autoplay_remaining_class %>
+              pointer-events-none flex h-[50%] w-full text-center items-center justify-center absolute text-base text-black'>
+            50
+          </div>
+        </button>
+
+      </div>
+      <div class='w-1/3 flex items-center justify-center flex-col'>
+        <div class='mb-[5%] flex items-center justify-center'>
+          <button class='<%= buy_button_class %> h-[6rem] w-[8rem]'>
+            <svg width='100%' height='100%' class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+              <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_ticket' width='100%' height='100%' />
+            </svg>
+          </button>
+        </div>
+        <div class='w-3/4 flex justify-evenly'>
+          <div class='ui-secondary-button flex items-center justify-center'>
+            <button class='<%= autoplay_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_autoplay' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+          <div class='ui-secondary-button flex items-center justify-center'>
+            <button class='<%= menu_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_menu' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Win -->
+        <div class='w-full flex justify-evenly mt-[2%] text-3xl' style='font-size: min(1.7rem,3.5vw)'>
+          <span>
+            <%= win_title %>&nbsp;
+          </span>
+          <span class='<%= win_class %>'></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id='kumu-ui-landscape' class='portrait:hidden w-full h-full text-2xl'>
+    <div class='w-full h-[2rem] absolute flex bottom-2 left-0 flex-row'>
+      <!-- Balance & WIN -->
+      <div class='flex absolute left-4 w-[30%]'>
+        <span>
+          <%= balance_title %>&nbsp;
+        </span>
+        <span class='<%= balance_class %>'></span>
+      </div>
+      <!-- FS meter -->
+      <div class='flex
+          <%= fs_container_class %>
+          absolute right-[50%] translate-x-[50%] justify-center' style='display: none;'>
+        <span>
+          <%= fs_title %> &nbsp;
+        </span>
+        <span class='<%= fs_class %>'>10/11</span>
+      </div>
+      <!-- Win -->
+      <div class='flex absolute right-4 w-[20%]'>
+        <span>
+          <%= win_title %>&nbsp;
+        </span>
+        <span class='<%= win_class %>'></span>
+      </div>
+    </div>
+    <div class='absolute top-4 right-4'>
+      <!-- LOGO HERE -->
+      <!-- <img src='<%= src_img_logo %>' class='h-[10rem]' /> -->
+    </div>
+    <div class='flex absolute top-4 right-4'>
+      <!-- Time -->
+      <span class='<%= time_class %>'></span>
+    </div>
+    <div class='w-[20%] h-[30%] flex absolute bottom-10 right-4'>
+      <!-- UI Buttons -->
+      <div class='w-full flex flex-col pointer-events-auto'>
+        <div class='h-[20%] flex items-center justify-center'>
+          <div class='ui-secondary-button flex'>
+            <button class='<%= autoplay_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use width='100%' height='100%' xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_autoplay' />
+              </svg>
+            </button>
+          </div>
+          <div class='w-[11rem] flex justify-center h-full'>
+
+            <button class='<%= buy_button_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_ticket' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+          <div class='ui-secondary-button flex'>
+            <button class='<%= menu_class %> h-full'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_menu' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class='h-[50%] flex items-center justify-center relative'>
+          <button class='<%= spin_class %>
+              pointer-events-auto w-full aspect-square rounded-full flex relative'>
+            <svg width='100%' height='100%'
+              class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95 focus:scale-95 rounded-full'>
+              <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_spin' width='100%' height='100%' />
+              <use class='<%= autoplay_infinity_class %>'
+                xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_infinity_black' width='100%' height='100%' />
+            </svg>
+            <div
+              class='<%= autoplay_remaining_class %>
+                pointer-events-none flex h-full w-full text-center items-center justify-center text-3xl absolute text-black'>
+              50
+            </div>
+          </button>
+        </div>
+
+        <div class='h-[25%] flex items-center justify-center mt-[0.5rem]'>
+          <div class='ui-secondary-button flex'>
+            <button class='<%= stake_down_class %>'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_minus' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+          <div class='flex-col w-[11rem] flex h-[5rem] whitespace-nowrap justify-center'>
+            <!-- Total Bet Title -->
+            <div class='flex justify-center'>
+              <p class='<%= total_bet_title_class %>'>
+                <%= total_bet_title %>
+              </p>
+            </div>
+            <!-- Total Bet Value -->
+            <div class='flex justify-center'>
+              <p class='<%= total_bet_class %>'></p>
+            </div>
+          </div>
+          <div class='ui-secondary-button flex'>
+            <button class='<%= stake_up_class %>'>
+              <svg width='100%' height='100%'
+                class='origin-center hover:scale-105 hover:cursor-pointer active:scale-95'>
+                <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_plus' width='100%' height='100%' />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

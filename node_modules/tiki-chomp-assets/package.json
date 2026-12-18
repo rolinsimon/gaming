@@ -1,0 +1,6 @@
+{
+  "name": "tiki-chomp-assets",
+  "version": "0.17.0",
+  "description": "Static asset bundle (css, i18n, preloader, symbol atlas) for Tiki Chomp!",
+  "private": true
+}

@@ -1,0 +1,102 @@
+<div id='<%= id_buy_bonus_container %>'
+  class='flex flex-col justify-start w-full h-full' <%= menu_title %>='buy_bonus'
+  <%= menu_height %>='63rem' <%= menu_width %>='40rem' <%= menu_height_lanscape %>='61rem'
+  <%= menu_width_lanscape %>='90rem'> 
+  <div class='overflow-y-auto h-full'>
+    <div class='flex flex-col justify-center items-center'>
+      
+      <style>
+        @media screen and (orientation: portrait) { 
+          .feature-overflow { overflow: hidden;width:80% } 
+          .feature-index-display { display: block } 
+          .feature-slider { pointer-events: auto; } 
+          .feature-arrow { display: block; } 
+        }
+          
+        @media screen and (orientation: landscape) { 
+          .feature-overflow { overflow: visible;width:100% } 
+          .feature-index-display { display: none } 
+          .feature-slider { pointer-events: none; } 
+          .feature-arrow { display: none; } 
+        }
+      </style>
+      <div class='flex justify-center items-center w-full'>
+        <svg id='<%= left_arrow_index %>' class='h-16 w-[10%] feature-arrow pointer-events-auto'>
+          <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_arrow' class='hover:cursor-pointer hover:scale-105' width='100%'
+            height='100%' />
+        </svg>
+        <div id='<%= id_features_container %>' class='inline-block whitespace-nowrap feature-overflow pointer-events-none'>
+          <div id='buyBonusDraggable' draggable="false" class='feature-slider inline-block w-full whitespace-nowrap pointer-events-auto'>
+          </div>
+        </div>
+        <svg id='<%= right_arrow_index %>' class='h-16 w-[10%] feature-arrow pointer-events-auto' style="transform: scaleX(-1)" >
+          <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_arrow' class='hover:cursor-pointer hover:scale-105' width='100%'
+            height='100%' />
+        </svg>
+      </div>
+      <svg id='<%= id_features_index %>' class='h-8 feature-index-display'>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" class='w-full mt-4' height="2px"
+        width="100%">
+        <line x1="0" y1="0" x2="100%" y2="0"
+          style="stroke:#F59E0B;stroke-width:2" />
+      </svg>
+      <div
+        class='h-12 text-white flex content-center justify-center whitespace-nowrap text-xl items-center'>
+        <%= bet_text %>
+      </div>
+      <div class='flex flex-row justify-center'>
+        <button id='<%= id_buy_less_bet_button %>' class='h-full mr-4'>
+          <svg
+            class='origin-center h-12 hover:cursor-pointer hover:scale-105 w-12 '>
+            <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_minus' width='100%'
+              height='100%' />
+          </svg>
+        </button>
+        <div id='<%= id_buy_bet_amount %>' class='h-12 w-40 text-white flex items-center content-center justify-center whitespace-nowrap text-xl
+        border-double border-4 rounded-2xl '>
+          100
+        </div>
+        <button id='<%= id_buy_more_bet_button %>' class='h-full ml-4'>
+          <svg
+            class='origin-center h-12 hover:cursor-pointer hover:scale-105 w-12'>
+            <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_plus' width='100%'
+              height='100%' />
+          </svg>
+        </button>
+      </div>
+      
+      <div class='w-full flex flex-row justify-center items-center mb-4'>
+        <div
+          class='h-12 text-white ml-8 mr-8 content-center whitespace-nowrap text-xl '>
+          <%= total_price_text %>
+        </div>
+        <div id='<%= id_total_price_amount %>'
+          class='h-12 text-yellow-400 mr-8 content-center whitespace-nowrap text-2xl '>
+        </div>
+      </div>
+      <div class='flex justify-center h-16 items-center'>
+        <button id='<%= id_buy_bonus_button %>'
+          class='h-12 w-40 items-center text-white flex content-center justify-center mb-8
+        whitespace-nowrap text-xl bg-amber-500 border-solid border-2 rounded-2xl hover:scale-105 hover:cursor-pointer active:scale-95'
+        style='text-shadow:4px 4px 2px #000000'>
+          <%= buy_text %>
+        </button>
+      </div>
+    </div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class='w-full' height="2px"
+    width="100%">
+    <line x1="0" y1="0" x2="100%" y2="0"
+      style="stroke:#F59E0B;stroke-width:2" />
+  </svg>
+  <div class='content-center justify-center flex w-full ' style='height: 4rem'>
+    <button id='<%= id_buy_bonus_close_button %>' class='size-16 h-full'>
+      <svg width='100%' height='100%'
+        class='origin-center p-3 hover:scale-105 hover:cursor-pointer active:scale-95'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' width='100%'
+          height='100%' />
+      </svg>
+    </button>
+  </div>
+</div>

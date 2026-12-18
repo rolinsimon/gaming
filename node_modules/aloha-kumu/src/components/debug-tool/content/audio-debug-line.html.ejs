@@ -1,0 +1,58 @@
+<tr class='border border-green-700'>
+  <td>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sound_name %>
+      class='flex flew-row w-full h-full items-center justify-center'
+    ><%= soundName %>
+    </div>
+  </td>
+  <td>
+    <div
+      class='flex flew-row w-full h-full items-center justify-center'
+    ><%= type %></div>
+  </td>
+  <td>
+    <div class='flex flew-row w-full h-full items-center justify-center'>
+      <button
+        id='<%= id_play_button %>'
+        class='flex items-center justify-center px-1 py-1 hover:scale-105 hover:cursor-pointer active:scale-95 w-[2rem] h-[2rem]'
+      >
+        <svg
+          width='100%'
+          height='100%'
+          class='flex items-center justify-center'
+        >
+          <use
+            xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_play_white'
+            width='100%'
+            height='100%'
+          />
+        </svg>
+      </button>
+      <button
+        id='<%= id_stop_button %>'
+        class='flex items-center justify-center px-1 py-1 hover:scale-105 hover:cursor-pointer active:scale-95 w-[2rem] h-[2rem]'
+      >
+        <svg
+          width='100%'
+          height='100%'
+          class='flex items-center justify-center'
+        >
+          <use
+            xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_stop'
+            width='100%'
+            height='100%'
+          />
+        </svg>
+      </button>
+    </div>
+  </td>
+  <td class='border border-green-700'>
+    <table  <%= aria_data_audio_cell %> = <%= data_cell_actions %>
+      id='<%= id_actions_table %>'
+      class='w-full h-full flex justify-items-center'
+    >
+      <tbody>
+      </tbody>
+    </table>
+  </td>
+</tr>

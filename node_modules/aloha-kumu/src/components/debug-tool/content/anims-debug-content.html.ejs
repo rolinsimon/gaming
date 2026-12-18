@@ -1,0 +1,28 @@
+<div id='<%= content_id %>' class='flex gap-4' <%= content_title %>="anim">
+    <fieldset
+    id='anims-global'
+    class='border border-solid border-gray-300 w-6/12 flex flex-col p-4'
+    >
+    <legend class='text-sm'>Global Settings:</legend>
+    <h4>GSAP Playback Speed</h4>
+    <input
+        type='range'
+        id='gsap-speed-slider'
+        class='w-10/12'
+        min='0'
+        max='8'
+        value='1'
+        step='0.2'
+    />
+    <label
+        for='gsap-speed-slider'
+        id='gsap-speed-slider-label'
+    >1x</label>
+    </fieldset>
+    <fieldset
+    id='anims'
+    class='border border-solid border-gray-300 w-6/12 flex flex-col p-4'
+    >
+    <legend class='text-sm'>Other:</legend>
+    </fieldset>
+</div>

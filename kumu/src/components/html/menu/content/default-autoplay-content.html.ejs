@@ -1,0 +1,31 @@
+<div id='<%= id_autoplay_container %>' class='w-full h-full'
+  <%= menu_title %>='autoplay' <%= menu_height %>='23rem' <%= menu_width %>='35rem'>
+  <div class='flex flex-col text-center text-white'
+    style='height: calc(100% - 4rem);'>
+    <div id='<%= id_button_container %>' class='pt-8 px-6 flex flex-row flex-wrap justify-items-center content-start
+     justify-around items-stretch'>
+    </div>
+    <div class='pt-8 px-8 flex flex-row flex-wrap justify-items-center content-start
+     justify-around items-stretch'>
+      <div id='<%= id_play_button %>' class='flex items-center justify-center mx-2 px-5 py-2 border border-[2px] rounded-xl hover:scale-105 hover:cursor-pointer active:scale-95 w-[12rem] h-[4rem]'>
+        <svg width='100%' height='100%' class='flex items-center justify-center'>
+          <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_play_gold' width='100%'
+            height='100%' />
+        </svg>
+          <%= start_autoplay_text %>
+      </div>
+    </div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class='w-full' height="2px" width="100%">
+    <line x1="0" y1="0" x2="100%" y2="0" style="stroke:#F59E0B;stroke-width:2" />
+  </svg>
+  <div class='content-center justify-center flex w-full ' style='height: 4rem'>
+    <button id='<%= id_autoplay_close_button %>' class='size-16 h-full'>
+      <svg width='100%' height='100%'
+        class='origin-center p-3 hover:scale-105 hover:cursor-pointer active:scale-95'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' width='100%'
+          height='100%' />
+      </svg>
+    </button>
+  </div>
+</div>

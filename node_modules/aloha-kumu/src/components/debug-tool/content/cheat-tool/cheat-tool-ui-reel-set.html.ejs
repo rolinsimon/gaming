@@ -1,0 +1,56 @@
+<div class='flex flex-col items-center text-black'>
+  <div id='<%= reel_set_ui_id %>' class='flex flex-col items-center block-size'>
+    <svg id='<%= arrow_up_id %>' class='origin-center h-[25%] w-full'>
+      <use
+        xlink:href='assets/static/svg-debug-sheet.svg#arrow_up'
+        class='h-full w-full max-h-full max-w-full pointer-events-auto'
+      />
+    </svg>
+    <div class='flex flex-row h-[25%]'>
+      <input
+        type='number'
+        id='<%= input_id %>'
+        min='0'
+        max='<%= input_max %>'
+        value='0'
+        class='reverseHacksawFormat h-full w-full'
+      />
+    </div>
+    <svg
+      id='<%= random_id %>'
+      class='origin-center h-[25%] w-full pointer-events-auto'
+    >
+      <use
+        xlink:href='assets/static/svg-debug-sheet.svg#arrow_random'
+        class='h-full w-full max-h-full max-w-full'
+      />
+    </svg>
+    <svg
+      id='<%= arrow_down_id %>'
+      class='origin-center h-[25%] w-full pointer-events-auto'
+    >
+      <use
+        xlink:href='assets/static/svg-debug-sheet.svg#arrow_down'
+        class='h-full w-full max-h-full max-w-full'
+      />
+    </svg>
+  </div>
+  <div id='<%= reel_set_search_id %>' class='flex flex-col block-size'>
+    <select
+      id='<%= reel_set_select_search_id %>'
+      class='reverseHacksawFormat mt-8 h-[25%] w-full'
+    >
+    </select>
+    <button id='<%= reel_set_search_valid_id %>' class='mt-2 h-[25%] w-full'>
+      <svg
+        class='origin-center h-full w-full hover:cursor-pointer hover:scale-105'
+      >
+        <use
+          xlink:href='assets/static/svg-debug-sheet.svg#force_tool'
+          width='100%'
+          height='100%'
+        />
+      </svg>
+    </button>
+  </div>
+</div>

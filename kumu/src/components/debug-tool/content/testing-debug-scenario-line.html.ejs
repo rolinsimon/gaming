@@ -1,0 +1,29 @@
+<div
+  id="<%= scenario_line_container %>"
+  class="w-full h-[15%] flex flex-row my-1 p-2 border-[1px] border-solid justify-between items-center"
+>
+  <div class="flex flex-row w-[75%] my-2 items-center">
+    <%= scenario_name %>
+  </div>
+  <input
+    type="checkbox"
+    id="<%= checkbox_scenario_selection %>"
+    class="w-[5%] mr-2 reverseHacksawFormat"
+  />
+  <button
+    id="<%= spin_test_scenario %>"
+    class="h-[50%] w-[20%] pointer-events-auto aspect-square rounded-full flex items-center"
+  >
+    <svg
+      width="100%"
+      height="100%"
+      class="origin-center hover:scale-105 hover:cursor-pointer active:scale-95 focus:scale-95 rounded-full"
+    >
+      <use
+        xlink:href="assets/static/svg-kumu-ui-sheet.svg#button_spin"
+        width="100%"
+        height="100%"
+      />
+    </svg>
+  </button>
+</div>

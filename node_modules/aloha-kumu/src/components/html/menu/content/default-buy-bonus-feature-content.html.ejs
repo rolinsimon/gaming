@@ -1,0 +1,36 @@
+
+<div class='inline-block feature-orientation align-top pointer-events-auto <%= feature_selected %>'>
+  
+  <style>
+    @media screen and (orientation: portrait) {
+      .feature-orientation { width: 100% }
+      .<%= feature_selected %> { }
+      .<%= image_selected %> { }
+      }
+      
+    @media screen and (orientation: landscape) {
+      .feature-orientation { width: <%= landscape_feature_width %>  }
+      .feature-orientation:hover { background-color:rgb(50 50 50 / var(--tw-bg-opacity, 1)) }
+      .<%= feature_selected %> { background-color:rgb(35 35 35) }
+      .<%= image_selected %> { transform: scale(0.80);}
+      }
+  </style>
+  <div 
+    class='h-28 text-white font-bold text-2xl text-center whitespace-pre-line pointer-events-none flex flex-col justify-center'>
+    <%= feature_name_text %>
+  </div>
+  <div class='h-96 flex justify-center items-center'>
+    <img id='<%= id_feature_image %>' src='<%= src_feature_image %>' class='<%= image_selected %> max-h-full pointer-events-none' draggable="false" >
+    </img>
+  </div>
+  <div class='h-20 inline-block text-white text-xl text-pretty text-center pointer-events-none w-full '>
+    <div 
+      class=''>
+      <%= feature_price_text %>
+    </div>
+    <div 
+      class=''>
+      <%= feature_description_text %>
+    </div>
+  <div>
+</div>

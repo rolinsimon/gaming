@@ -1,0 +1,46 @@
+<div id='<%= content_id %>' class='flex h-full min-h-0 w-full flex-row gap-2 overflow-hidden'
+<%= content_title %>="comms">
+  <div class='flex h-full min-h-0 w-[17rem] shrink-0 flex-col gap-2'>
+    <fieldset
+      id='<%= fieldset_id %>'
+      class='flex h-[35%] min-h-0 w-full flex-col overflow-y-auto border border-solid border-gray-300 px-2 py-2'
+    >
+      <legend class='text-sm'>Action : </legend>
+    </fieldset>
+    <fieldset
+      class='flex h-[65%] min-h-0 w-full flex-col border border-solid border-gray-300 p-4'
+    >
+      <legend class='text-sm'>History:</legend>
+      <select id='<%= records_container %>' size='20' class='min-h-0 w-full flex-1 text-gray-950'></select>
+    </fieldset>
+  </div>
+  <div class='flex h-full min-h-0 min-w-0 flex-1 flex-col gap-2'>
+    <fieldset
+      class='flex min-h-0 w-full flex-1 flex-col border border-solid border-gray-300 p-4'
+    >
+      <div class='flex justify-between items-center mb-2'>
+        <legend class='text-sm'>Response : </legend>
+        <div class='flex gap-2'>
+          <label for='raw-mode' class='px-3 py-1 text-xs cursor-pointer font-medium rounded text-center border border-gray-300 peer-checked/raw:text-white peer-checked/raw:bg-gray-600 text-gray-700 hover:text-white hover:bg-gray-600 active:bg-gray-700'>RAW</label>
+          <label for='parsed-mode' class='px-3 py-1 text-xs cursor-pointer font-medium rounded text-center border border-gray-300 peer-checked/parsed:text-white peer-checked/parsed:bg-gray-600 text-gray-700 hover:text-white hover:bg-gray-600 active:bg-gray-700'>Parsed</label>
+        </div>
+      </div>
+      <input type='radio' id='raw-mode' name='response-mode' class='peer/raw hidden' checked>
+      <input type='radio' id='parsed-mode' name='response-mode' class='peer/parsed hidden'>
+      <textarea
+        id='<%= response_container_raw %>'
+        class='min-h-0 w-full flex-1 resize-none text-gray-950 peer-checked/parsed:hidden'
+      >Awaiting..</textarea>
+      <textarea
+        id='<%= response_container_parsed %>'
+        class='min-h-0 w-full flex-1 resize-none text-gray-950 peer-checked/raw:hidden'
+      >Awaiting..</textarea>
+    </fieldset>
+    <button
+        type='button'
+        id='<%= copy_ct_string_id %>'
+        class='shrink-0 text-gray-700 hover:text-white border border-white hover:bg-gray-800 font-medium rounded-lg text-sm px-2 py-2 text-center'
+    >Copy CheatTool string
+    </button>
+  </div>
+</div>

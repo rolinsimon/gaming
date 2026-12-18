@@ -1,0 +1,153 @@
+fs_award.png
+size: 2048, 1376
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+glow
+  rotate: false
+  xy: 181, 1115
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+rays
+  rotate: false
+  xy: 892, 601
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+rays_soft
+  rotate: false
+  xy: 1406, 601
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+leaf_01
+  rotate: false
+  xy: 661, 877
+  size: 164, 362
+  orig: 164, 362
+  offset: 0, 0
+  index: -1
+leaf_02
+  rotate: false
+  xy: 503, 877
+  size: 92, 186
+  orig: 92, 186
+  offset: 0, 0
+  index: -1
+leaf_03
+  rotate: false
+  xy: 181, 877
+  size: 320, 203
+  orig: 320, 203
+  offset: 0, 0
+  index: -1
+leaf_04
+  rotate: false
+  xy: 1278, 1115
+  size: 196, 216
+  orig: 196, 216
+  offset: 0, 0
+  index: -1
+leaf_06
+  rotate: false
+  xy: 1064, 1115
+  size: 212, 222
+  orig: 212, 222
+  offset: 0, 0
+  index: -1
+leaf_07
+  rotate: false
+  xy: 1758, 191
+  size: 158, 269
+  orig: 158, 269
+  offset: 0, 0
+  index: -1
+leaf_09
+  rotate: false
+  xy: 439, 1082
+  size: 220, 288
+  orig: 220, 288
+  offset: 0, 0
+  index: -1
+leaf_10
+  rotate: false
+  xy: 1758, 2
+  size: 256, 187
+  orig: 256, 187
+  offset: 0, 0
+  index: -1
+leaf_11
+  rotate: false
+  xy: 1758, 462
+  size: 207, 122
+  orig: 207, 122
+  offset: 0, 0
+  index: -1
+leaf_12
+  rotate: false
+  xy: 827, 1115
+  size: 235, 250
+  orig: 235, 250
+  offset: 0, 0
+  index: -1
+leaf_14
+  rotate: false
+  xy: 1920, 799
+  size: 95, 156
+  orig: 95, 156
+  offset: 0, 0
+  index: -1
+leaf_15
+  rotate: false
+  xy: 1920, 586
+  size: 106, 211
+  orig: 106, 211
+  offset: 0, 0
+  index: -1
+wheel
+  rotate: false
+  xy: 2, 2
+  size: 888, 873
+  orig: 888, 873
+  offset: 0, 0
+  index: -1
+board
+  rotate: false
+  xy: 892, 2
+  size: 864, 597
+  orig: 864, 597
+  offset: 0, 0
+  index: -1
+shine
+  rotate: false
+  xy: 2, 877
+  size: 177, 494
+  orig: 177, 494
+  offset: 0, 0
+  index: -1
+twinkle
+  rotate: false
+  xy: 1967, 191
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+button_2_up
+  rotate: false
+  xy: 1478, 1119
+  size: 256, 163
+  orig: 256, 163
+  offset: 0, 0
+  index: -1
+button_2_down
+  rotate: false
+  xy: 1738, 1119
+  size: 256, 163
+  orig: 256, 163
+  offset: 0, 0
+  index: -1

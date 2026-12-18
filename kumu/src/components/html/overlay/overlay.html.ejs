@@ -1,0 +1,18 @@
+<div id="<%= idOverlayDiv %>">
+  <div
+    id="<%= idBlackDiv %>"
+    class="fixed top-0 left-0 w-full h-full bg-black pointer-events-auto"
+    style="opacity: <%= opacity %>"
+  ></div>
+  <div
+    id="<%= idToContinuDiv %>"
+    class="fixed top-0 left-0 w-full h-full pointer-events-auto"
+  >
+    <div
+      class="absolute bottom-4 left-0 w-full flex justify-center text-center text-white cursor-default"
+      style="text-shadow: 3px 3px black;font-size: min(2.25rem, 6vh, 6vw);bottom: min(1rem, 4vh, 4vw);"
+    >
+      <%= click_to_continu_text %>
+    </div>
+  </div>
+</div>

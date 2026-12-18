@@ -1,0 +1,192 @@
+
+
+<tr id='<%= audio_action_line_id %>' class='border border-green-700'>
+  <td class='cellTitleAudio'>
+    <div  <%= aria_data_audio_cell %> = <%= data_cell_action_name %>>
+      <select
+        id='<%= select_audio_action_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+
+      </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_action_vol_to %>>
+      <select
+        id='<%= select_action_vol_to_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+      </select>
+    </div>
+    
+  </td>
+  <td class='cellTitleAudio'>
+    <div  <%= aria_data_audio_cell %> = <%= data_cell_event_name %>>
+      <select
+        id='<%= select_action_event_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+
+      </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div  <%= aria_data_audio_cell %> = <%= data_cell_singleton %>>
+      <input type='checkbox' id='<%= check_audio_singleton_id %>' class='reverseHacksawFormat' />
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div  <%= aria_data_audio_cell %> = <%= data_cell_state_event_name %>>
+    <select
+      id='<%= select_action_state_event_id %>'
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+    >
+    </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div  <%= aria_data_audio_cell %> = <%= data_cell_spin_event_name %>>
+      <select
+        id='<%= select_action_spin_event_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+      </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_spin_reel_id %>>
+      <input type='text' id='<%= input_spin_reel_id %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_first_string %>>
+      <input type='text' id='<%= text_first_string_id %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sound_not_playing %>>
+      <select
+        id='<%= select_sound_not_playing_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+      </select></td>
+    </div>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_bigwin_index %>>
+      <input type='number' min="0" max="9" step="1" pattern="[0-9]"
+        id='<%= number_bigwin_index_id %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_land_reel_type %>>
+      <input type='text' id='<%= sym_land_reel_type %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_land_reel_index %>>
+      <input type='text' id='<%= sym_land_reel_index %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_land_id %>>
+      <input type='text' id='<%= sym_land_id %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_land_is_new %>>
+      <input type='text' id='<%= sym_land_is_new %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_land_wto_index %>>
+      <input type='text' id='<%= sym_land_wto_index %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_sym_has_moved %>>
+      <input type='text' id='<%= sym_has_moved %>' 
+      class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+
+  <td class='cellTitleAudio'> 
+    <div <%= aria_data_audio_cell %> = <%= data_cell_action_delay %>>
+      <input type='number' min="0" max="30" step="0.01" pattern="[0-9]{2}.[0-9]{2}"
+        id='<%= number_action_delay_id %>' 
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>    
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_action_duration %>>
+      <input type='number' min="0" max="10" step="0.01" pattern="[0-9]{2}.[0-9]{2}"
+        id='<%= number_action_duration_id %>' 
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_action_vol_from %>>
+      <select
+        id='<%= select_action_vol_from_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+      </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_other_vol_to %>>
+      <select
+        id='<%= select_action_other_vol_id %>'
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'
+      >
+      </select>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_other_duration %>>
+      <input type='number' min="0" max="10" step="0.01" pattern="[0-9]{2}.[0-9]{2}"
+        id='<%= number_action_other_duration_id %>' 
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_action_rate %>>
+      <input type='number' min="0.5" max="4" step="0.1" pattern="[0-9]{2}.[0-9]{2}"
+        id='<%= number_action_rate_id %>' 
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+  <td class='cellTitleAudio'>
+    <div <%= aria_data_audio_cell %> = <%= data_cell_loops %>>
+      <input type='number' min="-1" max="100" step="1" pattern="[0-9]{2}"
+        id='<%= number_loops_id %>' 
+        class='reverseHacksawFormat bg-black p-2 my-1 mx-2 text-[0.8rem]'/>
+    </div>
+  </td>
+
+
+  <td class='cellTitleAudio'>
+    <div id='<%= delete_action_id %>'>
+      <svg
+        class='size-6 mx-2 hover:scale-105 hover:cursor-pointer active:scale-95'
+      >
+        <use
+        
+          xlink:href='assets/static/svg-debug-sheet.svg#btn-close'
+          width='100%'
+          height='100%'
+        />
+      </svg>
+    </div>
+  </td>
+  
+</tr>

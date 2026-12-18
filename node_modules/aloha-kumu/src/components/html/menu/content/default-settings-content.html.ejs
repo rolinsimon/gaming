@@ -1,0 +1,144 @@
+<div id='<%= id_settings_container %>'
+  class='flex flex-col justify-start w-full h-full py-2' <%= menu_title %>='settings'
+  <%= menu_height %>='44rem' <%= menu_width %>='32rem'>
+  <div class='overflow-y-auto h-full'>
+    <div class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+        <%= all_sounds_text %>
+      </div>
+      <button id='<%= id_all_sounds_button %>' class='w-20 h-full mr-4'>
+        <svg
+          class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+          <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_sound_off' width='100%'
+            height='100%' />
+        </svg>
+      </button>
+    </div>
+    <div class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-20'>
+        <%= sounds_effect_text %>
+      </div>
+      <button id='<%= id_sounds_effect_button %>' class='w-20 h-full mr-4'>
+        <svg
+          class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+          <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_setting_off' width='100%'
+            height='100%' />
+        </svg>
+      </button>
+    </div>
+    <div class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-20'>
+        <%= music_text %>
+      </div>
+      <button id='<%= id_music_button %>' class='w-20 h-full mr-4'>
+        <svg
+          class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+          <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_setting_off' width='100%'
+            height='100%' />
+        </svg>
+      </button>
+    </div>
+    <div id='<%= id_turbo_mode_option %>' class='h-16 mb-4' style='height:4rem'>
+      <svg xmlns="http://www.w3.org/2000/svg" class='w-full my-2 px-8'
+        height="2px" width="100%">
+        <line x1="0" y1="0" x2="100%" y2="0"
+          style="stroke:#F59E0B;stroke-width:2" />
+      </svg>
+      <div class='w-full flex flex-row justify-between items-center'>
+        <div
+          class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+          <%= turbo_mode_text %>
+        </div>
+        <button id='<%= id_turbo_mode_button %>' class='w-20 h-full mr-4'>
+          <svg
+            class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+            <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_setting_off' width='100%'
+              height='100%' />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id='<%= id_super_turbo_mode_option %>' class='h-16 mb-4' style='height:4rem'>
+      <svg xmlns="http://www.w3.org/2000/svg" class='w-full my-2 px-8'
+        height="2px" width="100%">
+        <line x1="0" y1="0" x2="100%" y2="0"
+          style="stroke:#F59E0B;stroke-width:2" />
+      </svg>
+      <div class='w-full flex flex-row justify-between items-center'>
+        <div
+          class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+          <%= super_turbo_mode_text %>
+        </div>
+        <button id='<%= id_super_turbo_mode_button %>' class='w-20 h-full mr-4'>
+          <svg
+            class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+            <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_setting_off' width='100%'
+              height='100%' />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <svg xmlns="http://www.w3.org/2000/svg" class='w-full my-2 px-8'
+      height="2px" width="100%">
+      <line x1="0" y1="0" x2="100%" y2="0"
+        style="stroke:#F59E0B;stroke-width:2" />
+    </svg>
+    <div class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+        <%= skip_intro_text %>
+      </div>
+      <button id='<%= id_skip_intro_button %>' class='w-20 h-full mr-4'>
+        <svg
+          class='origin-center h-16 w-20 hover:cursor-pointer hover:scale-105'>
+          <use xlink:href='assets/static/svg-kumu-ui-sheet.svg#button_setting_off' width='100%'
+            height='100%' />
+        </svg>
+      </button>
+    </div>
+    <div class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+        <%= graphics_quality_text %>
+      </div>
+      <select id='<%= id_graphics_quality_list %>' class='w-[7rem] h-full mr-4'>
+        <option value="<%= low_value %>"><%= low_text %></option>
+        <option value="<%= medium_value %>"><%= medium_text %></option>
+        <option value="<%= high_value %>"><%= high_text %></option>
+      </select>
+    </div>
+    <div id='<%= id_language_option %>' class='w-full flex flex-row justify-between items-center'>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size pl-2'>
+        <%= language_text %>
+      </div>
+      <select id='<%= id_language_list %>' class='w-[7rem] h-full mr-4'>
+        <option value="<%= english_unicode %>"><%= english_text %></option>
+        <option value="<%= french_unicode %>"><%= french_text %></option>
+      </select>
+    </div>
+    <div class='w-full flex flex-row justify-center items-center' style='height: 3rem'>
+      <button id='<%= id_refresh_button %>' class='w-[10rem] h-[75%] bg-amber-500 text-white button-font-size hover:scale-105 hover:cursor-pointer active:scale-95' style='border-radius: 12px;
+     text-align: center; box-sizing: border-box; border: 0;' style='display: none;'>
+        <%= refresh_text %>
+      </button>
+    </div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class='w-full my-2 px-8' height="2px"
+    width="100%">
+    <line x1="0" y1="0" x2="100%" y2="0"
+      style="stroke:#F59E0B;stroke-width:2" />
+  </svg>
+  <div class='content-center justify-center flex w-full ' style='height: 4rem'>
+    <button id='<%= id_settings_close_button %>' class='w-full h-full'>
+      <svg width='100%' height='100%'
+        class='origin-center p-3 hover:scale-105 hover:cursor-pointer active:scale-95'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' width='100%'
+          height='100%' />
+      </svg>
+    </button>
+  </div>
+</div>

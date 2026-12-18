@@ -1,0 +1,26 @@
+<div
+  id='<%= state_container_id %>'
+  class='flex text-sm absolute bg-black border-[2px] border-solid rounded-2xl items-center justify-center'
+>
+  <%= state_name %>
+  <div id='<%= state_container_id %><%= enter_breakpoint_suffix %>' class='opacity-0'>
+    <svg class='h-[12px] w-[12px] absolute left-0 ml-2'>
+      <circle
+        cx='6'
+        cy='6'
+        r='6'
+        style='stroke: darkred; fill:<%= color_breakpoint %>'
+      > </circle>
+    </svg>
+  </div>
+  <div id='<%= state_container_id %><%= exit_breakpoint_suffix %>' class='opacity-0'>
+    <svg class='h-[12px] w-[12px] absolute right-0 mr-2'>
+      <circle
+        cx='6'
+        cy='6'
+        r='6'
+        style='stroke: darkred; fill:<%= color_breakpoint %>'
+      > </circle>
+    </svg>
+  </div>
+</div>

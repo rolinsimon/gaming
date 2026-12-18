@@ -1,0 +1,65 @@
+<div id='<%= id_menu_buttons_container %>' class='w-full h-full overflow-y-auto'
+  <%= menu_title %>='game_name' <%= menu_height %>='35rem' <%= menu_width %>='31rem'>
+  <div class='overflow-y-auto h-full'>
+    <div id='<%= id_menu_btn_game_rules %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_info' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= game_rules_text %>
+      </div>
+    </div>
+    <div id='<%= id_menu_btn_paytable %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_paytable' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= paytable_text %>
+      </div>
+    </div>
+    <div id='<%= id_menu_btn_settings %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_settings' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= menu_settings_text %>
+      </div>
+    </div>
+    <div id='<%= id_menu_btn_autoplay %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_autoplay' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= menu_autoplay_text %>
+      </div>
+    </div>
+    <div id='<%= id_menu_btn_buy_bonus %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_ticket' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= menu_buy_bonus_text %>
+      </div>
+    </div>
+    <div id='<%= id_menu_btn_leave_game %>'
+      class='flex flex-row justify-start w-full hover:bg-neutral-800 py-2 px-2'>
+      <svg class='origin-center h-16 w-20'>
+        <use xlink:href='assets/static/svg-kumu-menu-sheet.svg#button_leave' class='size-16' />
+      </svg>
+      <div
+        class='h-16 text-white mx-2 content-center whitespace-nowrap button-font-size'>
+        <%= leave_game_text %>
+      </div>
+    </div>
+  </div>
+</div>
